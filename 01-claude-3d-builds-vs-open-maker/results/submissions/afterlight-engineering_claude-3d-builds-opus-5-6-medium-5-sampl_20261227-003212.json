@@ -1,0 +1,1177 @@
+{
+  "run_summary": {
+    "aggregate_score": 0.0537,
+    "validity_rate": 0.0617,
+    "n_samples": 81,
+    "n_valid": 5,
+    "n_invalid": 0,
+    "n_missing": 76,
+    "score_by_task_type": {
+      "generation": 0.0887,
+      "editing": 0.0
+    },
+    "per_task_scores": {
+      "generation": {
+        "score": 0.0887,
+        "validity_rate": 0.102,
+        "n_samples": 49,
+        "n_valid": 5,
+        "n_invalid": 0,
+        "n_missing": 44
+      },
+      "editing": {
+        "score": 0.0,
+        "validity_rate": 0.0,
+        "n_samples": 32,
+        "n_valid": 0,
+        "n_invalid": 0,
+        "n_missing": 32
+      }
+    },
+    "per_sample_scores": {
+      "101": {
+        "status": "valid",
+        "cad_score": 0.8901,
+        "task_type": "generation"
+      },
+      "102": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "103": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "104": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "105": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "106": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "107": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "108": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "109": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "110": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "111": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "112": {
+        "status": "valid",
+        "cad_score": 0.9813,
+        "task_type": "generation"
+      },
+      "113": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "114": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "115": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "116": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "117": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "118": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "119": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "120": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "121": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "122": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "123": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "124": {
+        "status": "valid",
+        "cad_score": 0.8984,
+        "task_type": "generation"
+      },
+      "125": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "126": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "127": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "128": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "129": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "130": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "131": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "132": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "133": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "134": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "135": {
+        "status": "valid",
+        "cad_score": 0.7042,
+        "task_type": "generation"
+      },
+      "136": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "137": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "138": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "139": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "140": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "141": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "142": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "143": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "145": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "146": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "147": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "148": {
+        "status": "valid",
+        "cad_score": 0.8739,
+        "task_type": "generation"
+      },
+      "149": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "150": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "generation"
+      },
+      "201": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "202": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "203": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "204": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "205": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "206": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "207": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "208": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "209": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "211": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "212": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "214": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "215": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "217": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "218": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "224": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "225": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "229": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "230": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "231": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "238": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "240": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "241": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "242": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "243": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "244": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "245": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "246": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "247": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "248": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "249": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      },
+      "250": {
+        "status": "missing",
+        "cad_score": 0.0,
+        "task_type": "editing"
+      }
+    }
+  },
+  "per_sample_results": {
+    "101": {
+      "status": "valid",
+      "validation": {
+        "is_valid": true,
+        "is_watertight": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 148,
+        "volume": 332191.79,
+        "bbox": {
+          "x": 216.48,
+          "y": 150.31,
+          "z": 45.0
+        },
+        "topology_errors": []
+      },
+      "gt_metrics": {
+        "shape_surface_distance_f1": 0.9843497755879514,
+        "shape_volume_iou": 0.9201648830584256,
+        "shape_similarity_score": 0.9522573293231885
+      },
+      "shape_diagnostics": {
+        "part_diagonal": 267.35763294814495,
+        "surface_distance_f1": 0.9843497755879514,
+        "surface_distance_precision": 0.98482,
+        "surface_distance_recall": 0.98388,
+        "surface_distance_threshold": 1.3367881647407247,
+        "surface_distance_mean_chamfer": 0.2987350280521528,
+        "surface_distance_mean_normal_dot": 0.9956559771173432,
+        "volume_intersection": 317622.31075253093,
+        "volume_union": 345179.77875532943,
+        "volume_symmetric_difference": 27557.4680027985
+      },
+      "alignment": {
+        "rmse": 1.7242
+      },
+      "interface_metrics": {
+        "score": 0.7729,
+        "contexts": {
+          "1": {
+            "score": 0.7532,
+            "sub_volumes": {
+              "1__KOR": 0.9597,
+              "2__KOR": 0.7966,
+              "3__KOR": 0.7777,
+              "4__KOR": 0.7532,
+              "5__KOR": 0.782,
+              "6__KOR": 0.8046,
+              "7__KOR": 0.8116
+            }
+          },
+          "2": {
+            "score": 0.7927,
+            "sub_volumes": {
+              "1__KOR": 0.9631,
+              "2__KOR": 0.952,
+              "3__KOR": 0.9321,
+              "4__KOR": 0.9591,
+              "5__KOR": 0.8132,
+              "6__KOR": 0.8767,
+              "7__KOR": 0.7927,
+              "8__KOR": 0.8097
+            }
+          }
+        }
+      },
+      "topology_metrics": {
+        "candidate": {
+          "b0": 1,
+          "b1": 6,
+          "b2": 0,
+          "chi_surface": -10,
+          "n_components": 1,
+          "n_triangles": 10988,
+          "n_vertices": 5484,
+          "linear_deflection_mm": 0.26735763294814496
+        },
+        "gt": {
+          "b0": 1,
+          "b1": 6,
+          "b2": 0,
+          "chi_surface": -10,
+          "n_components": 1,
+          "n_triangles": 11808,
+          "n_vertices": 5894,
+          "linear_deflection_mm": 0.26746769680873855
+        },
+        "per_axis_scores": {
+          "b0": 1.0,
+          "b1": 1.0,
+          "b2": 1.0
+        },
+        "score": 1.0
+      },
+      "cad_score": 0.8900629317292754
+    },
+    "102": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "103": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "104": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "105": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "106": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "107": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "108": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "109": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "110": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "111": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "112": {
+      "status": "valid",
+      "validation": {
+        "is_valid": true,
+        "is_watertight": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 302,
+        "volume": 6045.38,
+        "bbox": {
+          "x": 55.82,
+          "y": 10.82,
+          "z": 39.52
+        },
+        "topology_errors": []
+      },
+      "gt_metrics": {
+        "shape_surface_distance_f1": 0.9990999995996397,
+        "shape_volume_iou": 0.9834656044331351,
+        "shape_similarity_score": 0.9912828020163874
+      },
+      "shape_diagnostics": {
+        "part_diagonal": 69.2995962471953,
+        "surface_distance_f1": 0.9990999995996397,
+        "surface_distance_precision": 0.99912,
+        "surface_distance_recall": 0.99908,
+        "surface_distance_threshold": 0.34649798123597647,
+        "surface_distance_mean_chamfer": 0.0208825991625285,
+        "surface_distance_mean_normal_dot": 0.9992837150395675,
+        "volume_intersection": 6017.385080523081,
+        "volume_union": 6118.551633528123,
+        "volume_symmetric_difference": 101.16655300504135
+      },
+      "alignment": {
+        "rmse": 0.3954
+      },
+      "interface_metrics": {
+        "score": 0.962,
+        "contexts": {
+          "1": {
+            "score": 0.9864,
+            "sub_volumes": {
+              "1__KOR": 0.988,
+              "2__KOR": 0.9864
+            }
+          },
+          "2": {
+            "score": 0.9376,
+            "sub_volumes": {
+              "1__KOR": 0.9376
+            }
+          }
+        }
+      },
+      "topology_metrics": {
+        "candidate": {
+          "b0": 1,
+          "b1": 4,
+          "b2": 0,
+          "chi_surface": -6,
+          "n_components": 1,
+          "n_triangles": 16044,
+          "n_vertices": 8016,
+          "linear_deflection_mm": 0.0692995962471953
+        },
+        "gt": {
+          "b0": 1,
+          "b1": 4,
+          "b2": 0,
+          "chi_surface": -6,
+          "n_components": 1,
+          "n_triangles": 16778,
+          "n_vertices": 8383,
+          "linear_deflection_mm": 0.06935776934699059
+        },
+        "per_axis_scores": {
+          "b0": 1.0,
+          "b1": 1.0,
+          "b2": 1.0
+        },
+        "score": 1.0
+      },
+      "cad_score": 0.9813131208065551
+    },
+    "113": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "114": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "115": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "116": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "117": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "118": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "119": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "120": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "121": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "122": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "123": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "124": {
+      "status": "valid",
+      "validation": {
+        "is_valid": true,
+        "is_watertight": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 293,
+        "volume": 149296.08,
+        "bbox": {
+          "x": 201.89,
+          "y": 40.0,
+          "z": 80.94
+        },
+        "topology_errors": []
+      },
+      "gt_metrics": {
+        "shape_surface_distance_f1": 0.968804958660625,
+        "shape_volume_iou": 0.9511586309574849,
+        "shape_similarity_score": 0.959981794809055
+      },
+      "shape_diagnostics": {
+        "part_diagonal": 221.26736480586175,
+        "surface_distance_f1": 0.968804958660625,
+        "surface_distance_precision": 0.9666,
+        "surface_distance_recall": 0.97102,
+        "surface_distance_threshold": 1.1063368240293088,
+        "surface_distance_mean_chamfer": 0.17953490274399878,
+        "surface_distance_mean_normal_dot": 0.9909937059383388,
+        "volume_intersection": 145280.4963732775,
+        "volume_union": 152740.5541460847,
+        "volume_symmetric_difference": 7460.057772807195
+      },
+      "alignment": {
+        "rmse": 1.1769
+      },
+      "interface_metrics": {
+        "score": 0.9389,
+        "contexts": {
+          "1": {
+            "score": 0.9244,
+            "sub_volumes": {
+              "1__KOR": 0.9244,
+              "2__KOR": 0.9385
+            }
+          },
+          "2": {
+            "score": 0.9534,
+            "sub_volumes": {
+              "1__KOR": 0.9534
+            }
+          }
+        }
+      },
+      "topology_metrics": {
+        "candidate": {
+          "b0": 1,
+          "b1": 4,
+          "b2": 0,
+          "chi_surface": -6,
+          "n_components": 1,
+          "n_triangles": 16908,
+          "n_vertices": 8448,
+          "linear_deflection_mm": 0.22126736480586176
+        },
+        "gt": {
+          "b0": 1,
+          "b1": 5,
+          "b2": 0,
+          "chi_surface": -8,
+          "n_components": 1,
+          "n_triangles": 16122,
+          "n_vertices": 8053,
+          "linear_deflection_mm": 0.22149327478493958
+        },
+        "per_axis_scores": {
+          "b0": 1.0,
+          "b1": 0.6944444444444445,
+          "b2": 1.0
+        },
+        "score": 0.6944444444444445
+      },
+      "cad_score": 0.898441606812511
+    },
+    "125": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "126": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "127": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "128": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "129": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "130": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "131": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "132": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "133": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "134": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "135": {
+      "status": "valid",
+      "validation": {
+        "is_valid": true,
+        "is_watertight": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 102,
+        "volume": 30421.53,
+        "bbox": {
+          "x": 254.0,
+          "y": 114.0,
+          "z": 40.0
+        },
+        "topology_errors": []
+      },
+      "gt_metrics": {
+        "shape_surface_distance_f1": 0.932588377743703,
+        "shape_volume_iou": 0.6087721391019002,
+        "shape_similarity_score": 0.7706802584228016
+      },
+      "shape_diagnostics": {
+        "part_diagonal": 281.3237348025225,
+        "surface_distance_f1": 0.932588377743703,
+        "surface_distance_precision": 0.93382,
+        "surface_distance_recall": 0.93136,
+        "surface_distance_threshold": 1.4066186740126125,
+        "surface_distance_mean_chamfer": 0.4430070378794966,
+        "surface_distance_mean_normal_dot": 0.9636941445875291,
+        "volume_intersection": 22937.10033848396,
+        "volume_union": 37677.64466409755,
+        "volume_symmetric_difference": 14740.544325613588
+      },
+      "alignment": {
+        "rmse": 1.1251
+      },
+      "interface_metrics": {
+        "score": 0.4897,
+        "contexts": {
+          "1": {
+            "score": 0.4847,
+            "sub_volumes": {
+              "1__KOR": 0.4847,
+              "2__KOR": 0.5539
+            }
+          },
+          "2": {
+            "score": 0.4947,
+            "sub_volumes": {
+              "1__KOR": 0.4947,
+              "2__KOR": 0.6731
+            }
+          }
+        }
+      },
+      "topology_metrics": {
+        "candidate": {
+          "b0": 1,
+          "b1": 2,
+          "b2": 0,
+          "chi_surface": -2,
+          "n_components": 1,
+          "n_triangles": 1452,
+          "n_vertices": 724,
+          "linear_deflection_mm": 0.2813237348025225
+        },
+        "gt": {
+          "b0": 1,
+          "b1": 2,
+          "b2": 0,
+          "chi_surface": -2,
+          "n_components": 1,
+          "n_triangles": 1440,
+          "n_vertices": 718,
+          "linear_deflection_mm": 0.2813237348025225
+        },
+        "per_axis_scores": {
+          "b0": 1.0,
+          "b1": 1.0,
+          "b2": 1.0
+        },
+        "score": 1.0
+      },
+      "cad_score": 0.7041521033691207
+    },
+    "136": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "137": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "138": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "139": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "140": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "141": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "142": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "143": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "145": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "146": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "147": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "148": {
+      "status": "valid",
+      "validation": {
+        "is_valid": true,
+        "is_watertight": true,
+        "solid_count": 1,
+        "shell_count": 1,
+        "face_count": 363,
+        "volume": 1022594.55,
+        "bbox": {
+          "x": 202.2,
+          "y": 100.0,
+          "z": 218.0
+        },
+        "topology_errors": []
+      },
+      "gt_metrics": {
+        "shape_surface_distance_f1": 0.9380765657879309,
+        "shape_volume_iou": 0.981892951124775,
+        "shape_similarity_score": 0.959984758456353
+      },
+      "shape_diagnostics": {
+        "part_diagonal": 317.8160224838191,
+        "surface_distance_f1": 0.9380765657879309,
+        "surface_distance_precision": 0.94164,
+        "surface_distance_recall": 0.93454,
+        "surface_distance_threshold": 1.5890801124190954,
+        "surface_distance_mean_chamfer": 0.07584746085667897,
+        "surface_distance_mean_normal_dot": 0.9780260170052523,
+        "volume_intersection": 1018373.2729099959,
+        "volume_union": 1037153.0539489381,
+        "volume_symmetric_difference": 18779.78103894228
+      },
+      "alignment": {
+        "rmse": 2.6734
+      },
+      "interface_metrics": {
+        "score": 0.9378,
+        "contexts": {
+          "1": {
+            "score": 0.9378,
+            "sub_volumes": {
+              "1__KOR": 1.0,
+              "2__KOR": 0.9378,
+              "3__KOR": 0.953,
+              "4__KOR": 0.9673,
+              "5__KOR": 0.9735,
+              "6__KOR": 0.9631,
+              "7__KOR": 0.9804
+            }
+          }
+        }
+      },
+      "topology_metrics": {
+        "candidate": {
+          "b0": 1,
+          "b1": 32,
+          "b2": 0,
+          "chi_surface": -62,
+          "n_components": 1,
+          "n_triangles": 15184,
+          "n_vertices": 7530,
+          "linear_deflection_mm": 0.3178160224838191
+        },
+        "gt": {
+          "b0": 1,
+          "b1": 24,
+          "b2": 0,
+          "chi_surface": -46,
+          "n_components": 1,
+          "n_triangles": 15260,
+          "n_vertices": 7584,
+          "linear_deflection_mm": 0.3178160224838344
+        },
+        "per_axis_scores": {
+          "b0": 1.0,
+          "b1": 0.573921028466483,
+          "b2": 1.0
+        },
+        "score": 0.573921028466483
+      },
+      "cad_score": 0.8738981090758379
+    },
+    "149": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "150": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "201": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "202": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "203": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "204": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "205": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "206": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "207": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "208": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "209": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "211": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "212": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "214": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "215": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "217": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "218": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "224": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "225": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "229": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "230": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "231": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "238": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "240": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "241": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "242": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "243": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "244": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "245": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "246": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "247": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "248": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "249": {
+      "status": "missing",
+      "cad_score": 0.0
+    },
+    "250": {
+      "status": "missing",
+      "cad_score": 0.0
+    }
+  }
+}

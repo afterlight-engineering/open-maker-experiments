@@ -1,0 +1,19 @@
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Raw screen recordings & large video files (never commit raw video)
+media/
+**/media/
+*.mov
+*.mp4
+*.mkv
+*.avi
+
+# Gated third-party benchmark assets (do not redistribute per BenchCAD 2.0 terms)
+**/input/assets/benchcad2/
+
+# Python
+__pycache__/
+.venv/
+*.pyc

@@ -1,0 +1,7 @@
+run_date,printer_owner,printer_model,filament,print_id,tool,sliced_cleanly,needed_supports,print_time_min,works_off_bed,caliper_notes,usability_1_to_5,notes
+2026-12-26,,,,print-01-aa-box,claude-3d-builds,,,,,,,
+2026-12-26,,,,print-01-aa-box,open-maker,,,,,,,
+2026-12-26,,,,print-02-phone-hinge,claude-3d-builds,,,,,,,
+2026-12-26,,,,print-02-phone-hinge,open-maker,,,,,,,
+2026-12-26,,,,print-03-hook,claude-3d-builds,,,,,,,
+2026-12-26,,,,print-03-hook,open-maker,,,,,,,
