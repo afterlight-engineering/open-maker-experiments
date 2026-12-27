@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Block gated BenchCAD 2.0 assets and raw video files
+        run: |
+          if git ls-files | grep -iE '(input/assets/benchcad2/|\.(mov|mp4|mkv|avi)$)'; then
+            echo "ERROR: Do not commit gated BenchCAD 2.0 files or raw video files."
+            exit 1
+          fi
+
+      - name: Validate Python scripts and CSV scorecards
+        run: |
+          python3 -m py_compile scripts/grade.py
+          python3 -c '
+          import csv, pathlib, sys
+          bad = False
+          for p in sorted(pathlib.Path(".").rglob("*.csv")):
+              with p.open(newline="", encoding="utf-8") as f:
+                  rows = list(csv.reader(f))
+              if not rows:
+                  print(f"Empty CSV: {p}")
+                  bad = True
+                  continue
+              width = len(rows[0])
+              for idx, r in enumerate(rows[1:], start=2):
+                  if len(r) != width:
+                      print(f"Column mismatch in {p}:{idx} (expected {width}, got {len(r)})")
+                      bad = True
+              print(f"OK {p} ({len(rows)-1} rows, {width} cols)")
+          sys.exit(1 if bad else 0)
+          '
