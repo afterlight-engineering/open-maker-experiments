@@ -37,4 +37,4 @@ Drop raw clips in `media/` (gitignored) or send directly — **phone at 4K 60fps
 3. **Real-world use (10s):** Drop 4 AA batteries into the box / rest a real phone on the stand.
 
 ## 6. Logging Results
-Record physical measurements in [results/scorecard.csv](results/scorecard.csv), save caliper/print photos in `results/runs/<print-id>/{claude,open-maker}/`, and summarize takeaways in [results/findings.md](results/findings.md).
+Record physical measurements in [results/scorecard.csv](results/scorecard.csv) (`settings_in_3mf`: the print settings the tool's own 3MF carries, if any, since giving them is part of the job; `runner_feedback`: the runner's own impressions, kept apart from the measured columns), save caliper/print photos in `results/runs/<print-id>/{claude,open-maker}/`, and summarize takeaways in [results/findings.md](results/findings.md).

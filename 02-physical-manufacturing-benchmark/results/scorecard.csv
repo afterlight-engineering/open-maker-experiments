@@ -1,9 +1,9 @@
-run_date,printer_owner,printer_model,filament,print_id,tool,sliced_cleanly,needed_supports,print_time_min,works_off_bed,caliper_notes,usability_1_to_5,notes
-2026-12-26,,,,print-01-aa-box,claude-3d-builds,,,,,,,
-2026-12-26,,,,print-01-aa-box,open-maker,,,,,,,
-2026-12-26,,,,print-02-phone-hinge,claude-3d-builds,,,,,,,
-2026-12-26,,,,print-02-phone-hinge,open-maker,,,,,,,
-2026-12-26,,,,print-03-hook,claude-3d-builds,,,,,,,
-2026-12-26,,,,print-03-hook,open-maker,,,,,,,
-2026-12-27,,,,print-04-magsafe-stand,claude-3d-builds,,,,,,,
-2026-12-27,,,,print-04-magsafe-stand,open-maker,,,,,,,
+run_date,printer_owner,printer_model,filament,print_id,tool,sliced_cleanly,needed_supports,print_time_min,works_off_bed,caliper_notes,usability_1_to_5,notes,settings_in_3mf,runner_feedback
+2026-12-26,,,,print-01-aa-box,claude-3d-builds,,,,,,,,,
+2026-12-26,,,,print-01-aa-box,open-maker,,,,,,,,,
+2026-12-26,,,,print-02-phone-hinge,claude-3d-builds,,,,,,,,,
+2026-12-26,,,,print-02-phone-hinge,open-maker,,,,,,,,,
+2026-12-26,,,,print-03-hook,claude-3d-builds,,,,,,,,,
+2026-12-26,,,,print-03-hook,open-maker,,,,,,,,,
+2026-12-27,,,,print-04-magsafe-stand,claude-3d-builds,yes,no,207,,,,"Not printed yet. Slicer estimate (OrcaSlicer 2.4.1, A1 0.4 mm, 0.20 mm, 2 walls, 15% gyroid): 87 g. With its own 3MF settings (4 walls, 40%): 371 min, 140 g. One part plus 3 steel bars and a rubber sole. Steel-bar pockets roof over as 25 mm bridges.","yes: 4 walls, 40% infill, 0.20 mm layers per part (for Bambu/Orca, PrusaSlicer and Cura); nothing for the clean finish asked for","Very thorough: checks everything, gives all the information, easy to use; every design element thought out, feels like a template even for something new; buy list, steps and plans all there; very impressed"
+2026-12-27,,,,print-04-magsafe-stand,open-maker,yes,no,166,,,,"Not printed yet. Slicer estimate, same profile: 74 g over 2 parts (base 87 min, upright 79 min), glued together. 3MF has no print settings. Exported upright stands straight and overlaps the base by 2,040 mm3; leaned 15 deg as assembled it fits with no overlap.",no,"Very fast; a strange design; assembly looks wrong (upright pushed in straight, expected to bend); 2 parts glued with super glue; doesn't show the USB-C cable or how the charger goes in; buy list is only glue and the charger; the push-out hole behind the charger is a good addition; 3MF has no print settings"
