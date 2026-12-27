@@ -9,8 +9,8 @@ run_date,contributor,suite,tier,task_id,tool,model,oneshot_pass,accuracy_score,t
 2026-12-26,,cadgenbench,drawing,cgb-135,open-maker-hosted,claude-opus-5.6-medium,yes,cad_score=0.8337 (iou=0.705; f1=0.953; iface=0.755; topo=1.000),99,26 credits,,clean-brep,no,v1 channel frame with slotted ears
 2026-12-26,,cadgenbench,drawing,cgb-148,claude-3d-builds,claude-opus-5.6-medium,yes,cad_score=0.8739 (iou=0.982; f1=0.938; iface=0.938; topo=0.574),600,~10.4% of 5hr Pro session (52% total / 5; 9% weekly),,clean-brep,no,v3 ribbed housing
 2026-12-26,,cadgenbench,drawing,cgb-148,open-maker-hosted,claude-opus-5.6-medium,yes,cad_score=0.7360 (iou=0.908; f1=0.785; iface=0.808; topo=0.372),298,72 credits,,clean-brep,no,v1 ribbed gearbox housing with flange
-,,cadtestbench,detailed,ctb-00520638,claude-3d-builds,,,,,,,,,
-,,cadtestbench,detailed,ctb-00520638,open-maker-hosted,,,,,,,,,
+,,cadtestbench,detailed,ctb-00520638,claude-3d-builds,,yes,14/15 (93.3%; 1u=1in),,,,clean-brep,no,
+,,cadtestbench,detailed,ctb-00520638,open-maker-hosted,,yes,15/15 (100.0%; 1u=100mm),,,,clean-brep,no,
 ,,cadtestbench,detailed,ctb-00009529,claude-3d-builds,,,,,,,,,
 ,,cadtestbench,detailed,ctb-00009529,open-maker-hosted,,,,,,,,,
 ,,cadtestbench,detailed,ctb-00037135,claude-3d-builds,,,,,,,,,
@@ -59,3 +59,21 @@ run_date,contributor,suite,tier,task_id,tool,model,oneshot_pass,accuracy_score,t
 ,,benchcad-2.0,task3,bc2-t3-002,open-maker-hosted,,,,,,,,,
 ,,benchcad-2.0,task4,bc2-t4-001,claude-3d-builds,,,,,,,,,
 ,,benchcad-2.0,task4,bc2-t4-001,open-maker-hosted,,,,,,,,,
+2026-12-27,JeevanV24,cadtestbench,detailed,ctb-00520638,open-maker-local,claude-opus-5.6-medium,yes,14/15 (93.3%; 1u=100mm),37,11241 tokens + 38946 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 50s in all
+2026-12-27,JeevanV24,cadtestbench,detailed,ctb-00009529,open-maker-local,claude-opus-5.6-medium,yes,11/15 (73.3%; 1:1),16,6131 tokens + 36528 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 24s in all
+2026-12-27,JeevanV24,cadtestbench,detailed,ctb-00037135,open-maker-local,claude-opus-5.6-medium,yes,18/18 (100.0%; 1u=1m),25,11665 tokens + 53680 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 2 version(s); 44s in all
+2026-12-27,JeevanV24,text2cad-bench,L1,t2c-L1_26,open-maker-local,claude-opus-5.6-medium,yes,,14,18559 tokens + 53841 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 2 version(s); 36s in all
+2026-12-27,JeevanV24,text2cad-bench,L1,t2c-L1_27,open-maker-local,claude-opus-5.6-medium,yes,,10,4706 tokens + 35618 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 19s in all
+2026-12-27,JeevanV24,text2cad-bench,L1,t2c-L1_43,open-maker-local,claude-opus-5.6-medium,yes,,9,4361 tokens + 35528 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 18s in all
+2026-12-27,JeevanV24,text2cad-bench,L1,t2c-L1_19,open-maker-local,claude-opus-5.6-medium,yes,,8,4283 tokens + 35593 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 18s in all
+2026-12-27,JeevanV24,text2cad-bench,L1,t2c-L1_52,open-maker-local,claude-opus-5.6-medium,yes,,7,4024 tokens + 35577 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 16s in all
+2026-12-27,JeevanV24,text2cad-bench,L2,t2c-L2_5,open-maker-local,claude-opus-5.6-medium,yes,,51,13345 tokens + 39995 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 65s in all
+2026-12-27,JeevanV24,text2cad-bench,L2,t2c-L2_32,open-maker-local,claude-opus-5.6-medium,yes,,16,5967 tokens + 36392 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 24s in all
+2026-12-27,JeevanV24,text2cad-bench,L2,t2c-L2_45,open-maker-local,claude-opus-5.6-medium,yes,,122,21365 tokens + 76737 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 138s in all
+2026-12-27,JeevanV24,text2cad-bench,L2,t2c-L2_37,open-maker-local,claude-opus-5.6-medium,yes,,18,6332 tokens + 36542 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 30s in all
+2026-12-27,JeevanV24,text2cad-bench,L2,t2c-L2_35,open-maker-local,claude-opus-5.6-medium,yes,,13,5312 tokens + 36092 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 33s in all
+2026-12-27,JeevanV24,text2cad-bench,L3,t2c-L3_9,open-maker-local,claude-opus-5.6-medium,yes,,38,9387 tokens + 38037 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 56s in all
+2026-12-27,JeevanV24,text2cad-bench,L3,t2c-L3_15,open-maker-local,claude-opus-5.6-medium,yes,,53,11780 tokens + 54462 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 66s in all
+2026-12-27,JeevanV24,text2cad-bench,L3,t2c-L3_2,open-maker-local,claude-opus-5.6-medium,yes,,31,8586 tokens + 37668 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 50s in all
+2026-12-27,JeevanV24,text2cad-bench,L3,t2c-L3_1,open-maker-local,claude-opus-5.6-medium,yes,,36,9753 tokens + 38373 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 50s in all
+2026-12-27,JeevanV24,text2cad-bench,L3,t2c-L3_24,open-maker-local,claude-opus-5.6-medium,no,,,47886 tokens + 97587 cached,,failed,no,v0.2.0 on Windows 11; no model after 4 tries of its own (not a closed solid; over 2 GB of memory); 286s in all

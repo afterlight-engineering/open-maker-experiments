@@ -45,7 +45,7 @@ BC2_DIR = EXP / "input" / "assets" / "benchcad2"
 TOOL_FOLDER = {
     "claude-3d-builds": "claude",
     "open-maker-hosted": "open-maker",
-    "open-maker-local": "open-maker",
+    "open-maker-local": "open-maker-local",
 }
 
 BC2_CASE_MAP = {
