@@ -1,5 +1,7 @@
 # print-04-magsafe-stand: run notes
 
+The Experiment 01-style software report is in [print-04-software-report.md](../../print-04-software-report.md).
+
 Both run on 2026-12-27 from the prompt in [input/prompts.md](../../../input/prompts.md), once each, in a fresh session, no follow-ups, no repairs. Not printed yet: everything below is from the files.
 
 ## Environment
@@ -60,5 +62,5 @@ Claude 3D Builds also gave plans and cutting templates as PDFs, and a STEP per p
 - The 3MF has no print settings ([open-maker#25](https://github.com/afterlight-engineering/open-maker/pull/25) adds them).
 
 ## Files
-- `claude/`: `model.step`, `claude.3mf`, `screenshot.png`
-- `open-maker/`: `model.step`, `openmaker.3mf`, `part.py` (the build123d script), `screenshot.png` (taken after the runner had moved some sliders: charger 56.4, lean 20°, gap 23, base 108; the files are as delivered: 56, 15°, 12, 96)
+- `claude/`: `model.step`, `claude.3mf`, `screenshot.png` (the app when it finished), `render.png` (its own image), `asked-first.png` (its first reply, asking for sizes)
+- `open-maker/`: `model.step`, `openmaker.3mf`, `part.py` (the build123d script), `screenshot.png` (the app when it finished), `junction.png` (where the upright meets the base), `report.md` (its answer to the report prompt, after the run)
