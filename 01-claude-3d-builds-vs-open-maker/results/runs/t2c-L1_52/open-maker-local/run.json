@@ -1,0 +1,65 @@
+{
+ "task_id": "t2c-L1_52",
+ "run": 1,
+ "started_utc": "2026-12-28T01:00:48.381Z",
+ "finished_utc": "2026-12-28T01:00:58.391Z",
+ "tool": "open-maker-local",
+ "open_maker": "0.2.0",
+ "open_maker_commit": "820d374",
+ "agent": "anthropic-api-key",
+ "model": "claude-opus-5-6",
+ "thinking": "medium",
+ "messages_sent": 1,
+ "ttfr_sec": 5.8,
+ "total_sec": 10.0,
+ "versions_saved": 1,
+ "failed_drawings": 0,
+ "api_steps": 3,
+ "tokens_input": 8,
+ "tokens_cache_write": 13365,
+ "tokens_cache_read": 23319,
+ "tokens_output": 825,
+ "tokens_total": 37517,
+ "manifold_errors": 0,
+ "model_exported": "yes",
+ "version_times_sec": [
+  [
+   1,
+   5.8
+  ]
+ ],
+ "title": "Slotted rectangular plate",
+ "log": [
+  "done: ",
+  "done: ",
+  "done: "
+ ],
+ "answer": "",
+ "trouble": "",
+ "usage_steps": [
+  {
+   "step": 1,
+   "stop_reason": "tool_use",
+   "input": 4,
+   "cache_write": 11293,
+   "cache_read": 0,
+   "output": 608
+  },
+  {
+   "step": 2,
+   "stop_reason": "tool_use",
+   "input": 2,
+   "cache_write": 733,
+   "cache_read": 11293,
+   "output": 69
+  },
+  {
+   "step": 3,
+   "stop_reason": "end_turn",
+   "input": 2,
+   "cache_write": 1339,
+   "cache_read": 12026,
+   "output": 148
+  }
+ ]
+}

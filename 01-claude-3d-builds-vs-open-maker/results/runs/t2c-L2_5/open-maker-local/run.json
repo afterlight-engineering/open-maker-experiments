@@ -1,0 +1,65 @@
+{
+ "task_id": "t2c-L2_5",
+ "run": 1,
+ "started_utc": "2026-12-28T01:32:40.382Z",
+ "finished_utc": "2026-12-28T01:33:58.447Z",
+ "tool": "open-maker-local",
+ "open_maker": "0.2.0",
+ "open_maker_commit": "820d374",
+ "agent": "anthropic-api-key",
+ "model": "claude-opus-5-6",
+ "thinking": "medium",
+ "messages_sent": 1,
+ "ttfr_sec": 68.4,
+ "total_sec": 78.1,
+ "versions_saved": 1,
+ "failed_drawings": 0,
+ "api_steps": 3,
+ "tokens_input": 8,
+ "tokens_cache_write": 20072,
+ "tokens_cache_read": 29861,
+ "tokens_output": 7869,
+ "tokens_total": 57810,
+ "manifold_errors": 0,
+ "model_exported": "yes",
+ "version_times_sec": [
+  [
+   1,
+   68.4
+  ]
+ ],
+ "title": "Slingshot Y pipe fitting",
+ "log": [
+  "done: ",
+  "done: ",
+  "done: "
+ ],
+ "answer": "I'm taking 20 mm as the outside diameter, with a 2 mm wall. That leaves one open 16 mm bore through all three tubes.\n\nThis is a Y fitting: a 20 mm stem forks smoothly into two 20 mm branches at 60°, with a rounded fork like a slingshot. The three bores are drawn as one open cavity with an even 2 mm wall, and \"Cut through\" under the design shows it.\n\nI assumed 20 mm is the outside diameter, so the bore is 16 mm. If pipes or hoses have to fit on it, measure them before you print.\n\nIt prints standing on its stem. The check found a small foot, so use a brim, and about 1 cm² of overhang, probably mostly the bore's roof under the fork, where supports would be hard to remove. One rim edge also stayed sharp, without its 0.4 mm bevel.",
+ "trouble": "",
+ "usage_steps": [
+  {
+   "step": 1,
+   "stop_reason": "tool_use",
+   "input": 4,
+   "cache_write": 11200,
+   "cache_read": 0,
+   "output": 7304
+  },
+  {
+   "step": 2,
+   "stop_reason": "tool_use",
+   "input": 2,
+   "cache_write": 7461,
+   "cache_read": 11200,
+   "output": 75
+  },
+  {
+   "step": 3,
+   "stop_reason": "end_turn",
+   "input": 2,
+   "cache_write": 1411,
+   "cache_read": 18661,
+   "output": 490
+  }
+ ]
+}

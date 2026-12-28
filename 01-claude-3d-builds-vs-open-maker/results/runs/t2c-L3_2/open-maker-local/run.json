@@ -1,0 +1,65 @@
+{
+ "task_id": "t2c-L3_2",
+ "run": 1,
+ "started_utc": "2026-12-28T01:36:41.550Z",
+ "finished_utc": "2026-12-28T01:37:08.955Z",
+ "tool": "open-maker-local",
+ "open_maker": "0.2.0",
+ "open_maker_commit": "820d374",
+ "agent": "anthropic-api-key",
+ "model": "claude-opus-5-6",
+ "thinking": "medium",
+ "messages_sent": 1,
+ "ttfr_sec": 22.1,
+ "total_sec": 27.4,
+ "versions_saved": 1,
+ "failed_drawings": 0,
+ "api_steps": 3,
+ "tokens_input": 8,
+ "tokens_cache_write": 15036,
+ "tokens_cache_read": 25057,
+ "tokens_output": 2444,
+ "tokens_total": 42545,
+ "manifold_errors": 0,
+ "model_exported": "yes",
+ "version_times_sec": [
+  [
+   1,
+   22.1
+  ]
+ ],
+ "title": "Corrugated sine fin heat sink",
+ "log": [
+  "done: ",
+  "done: ",
+  "done: "
+ ],
+ "answer": "This is your heat sink: a 100 × 50 × 3 mm base with five sine waves, joined to it in one piece. The 1 mm fin follows your formula along its centreline, so its troughs sink 0.5 mm into the base and the total height is 13.5 mm.\n\nI drew your Y as up, and laid it on its long side for printing, so the waves need no supports. Ordinary PLA carries heat poorly and softens when warm, so for real cooling have it made in aluminium from the STEP file under “Download”.",
+ "trouble": "",
+ "usage_steps": [
+  {
+   "step": 1,
+   "stop_reason": "tool_use",
+   "input": 4,
+   "cache_write": 11362,
+   "cache_read": 0,
+   "output": 2206
+  },
+  {
+   "step": 2,
+   "stop_reason": "tool_use",
+   "input": 2,
+   "cache_write": 2333,
+   "cache_read": 11362,
+   "output": 69
+  },
+  {
+   "step": 3,
+   "stop_reason": "end_turn",
+   "input": 2,
+   "cache_write": 1341,
+   "cache_read": 13695,
+   "output": 169
+  }
+ ]
+}
