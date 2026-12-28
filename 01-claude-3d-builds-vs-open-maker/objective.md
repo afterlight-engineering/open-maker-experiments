@@ -26,14 +26,14 @@ Full benchmark provenance, licenses, and exact selection rationale are documente
 
 ---
 
-## 3. Environment & Version Pinning (Fill Before Starting)
+## 3. Environment & Version Pinning
 
 | Field | Claude 3D Builds | Open Maker |
 | :--- | :--- | :--- |
-| **Date Run** | `YYYY-MM-DD` | `YYYY-MM-DD` |
-| **App / Plan** | Claude Pro / Max / Ultra (web) | `https://open-maker.app/` (hosted) or local `v0.1.6` |
-| **Model & Thinking** | e.g., Opus 5.6 | e.g., Opus 5.6 (Claude credits) |
-| **CAD / Mesh Inspector** | FreeCAD / Fusion / OrcaSlicer / `cadgenbench` scorer | Same |
+| **Date Run** | `2026-12-26` to `2026-12-28` | `2026-12-27` (`2026-12-28` UTC) |
+| **App / Plan** | Claude Pro (`$20/mo`, web; 2 accounts due to 5-hr limit) | Open Maker local `v0.2.0` (`main@820d374`, macOS, direct Claude API key) |
+| **Model & Thinking** | `claude-opus-5.6-medium` | `claude-opus-5-6` (`medium`) |
+| **CAD / Mesh Inspector** | `scripts/grade.py` (`build123d` + `cadquery`) + HF `CADGenBench` grader | Same |
 
 ---
 

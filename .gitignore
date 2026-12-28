@@ -13,6 +13,10 @@ media/
 # Gated third-party benchmark assets (do not redistribute per BenchCAD 2.0 terms)
 **/input/assets/benchcad2/
 
+# Large per-run CAD exports and raw HF submission bundles (kept locally)
+**/results/runs/
+**/results/submissions/
+
 # Python
 __pycache__/
 .venv/
