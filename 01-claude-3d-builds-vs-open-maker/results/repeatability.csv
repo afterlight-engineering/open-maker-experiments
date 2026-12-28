@@ -1,19 +1,19 @@
 run_date,contributor,task_id,tool,model,run_num,oneshot_pass,volume_mm3,bbox_x_mm,bbox_y_mm,bbox_z_mm,structural_group,notes
-,,t2c-L1_26,claude-3d-builds,,1,yes,95425.88,45.00,60.00,60.00,,
-,,t2c-L1_26,claude-3d-builds,,2,,,,,,,
-,,t2c-L1_26,claude-3d-builds,,3,,,,,,,
+2026-12-27,ritvikPuranik,t2c-L1_26,claude-3d-builds,claude-opus-5.6-medium,1,yes,95425.88,45.00,60.00,60.00,3/3 same,ttfr=132s (primary run)
+2026-12-28,ritvikPuranik,t2c-L1_26,claude-3d-builds,claude-opus-5.6-medium,2,yes,95425.88,45.00,60.00,60.00,3/3 same,ttfr=75s (acct2 Holiday 2x)
+2026-12-28,ritvikPuranik,t2c-L1_26,claude-3d-builds,claude-opus-5.6-medium,3,yes,95425.88,45.00,60.00,60.00,3/3 same,ttfr=136s (acct2 Holiday 2x)
 2026-12-28,ritvikPuranik,t2c-L1_26,open-maker-local,claude-opus-5-6-medium,1,yes,95425.88,45.00,60.00,60.00,,main@820d374
 2026-12-28,ritvikPuranik,t2c-L1_26,open-maker-local,claude-opus-5-6-medium,2,yes,95425.88,45.00,60.00,60.00,,main@820d374
 2026-12-28,ritvikPuranik,t2c-L1_26,open-maker-local,claude-opus-5-6-medium,3,yes,95425.88,45.00,60.00,60.00,,main@820d374
-2026-12-26,,cgb-101,claude-3d-builds,,1,yes,332191.79,45.00,148.00,200.00,,
-,,cgb-101,claude-3d-builds,,2,,,,,,,
-,,cgb-101,claude-3d-builds,,3,,,,,,,
+2026-12-26,ritvikPuranik,cgb-101,claude-3d-builds,claude-opus-5.6-medium,1,yes,332191.79,45.00,148.00,200.00,3/3 same,ttfr=285s (primary run)
+2026-12-28,ritvikPuranik,cgb-101,claude-3d-builds,claude-opus-5.6-medium,2,yes,332191.79,45.00,148.00,200.00,3/3 same,ttfr=301s (acct2 Holiday 2x)
+2026-12-28,ritvikPuranik,cgb-101,claude-3d-builds,claude-opus-5.6-medium,3,yes,332023.40,45.00,148.00,200.00,3/3 same,ttfr=212s (acct2 Holiday 2x)
 2026-12-28,ritvikPuranik,cgb-101,open-maker-local,claude-opus-5-6-medium,1,yes,332022.16,45.00,148.00,200.00,,main@820d374
 2026-12-28,ritvikPuranik,cgb-101,open-maker-local,claude-opus-5-6-medium,2,yes,332024.44,45.00,148.00,200.00,,main@820d374
 2026-12-28,ritvikPuranik,cgb-101,open-maker-local,claude-opus-5-6-medium,3,yes,332023.17,45.00,148.00,200.00,,main@820d374
-,,ctb-00520638,claude-3d-builds,,1,yes,3890.94,12.06,22.61,28.14,,
-,,ctb-00520638,claude-3d-builds,,2,,,,,,,
-,,ctb-00520638,claude-3d-builds,,3,,,,,,,
+2026-12-27,ritvikPuranik,ctb-00520638,claude-3d-builds,claude-opus-5.6-medium,1,yes,3890.94,12.06,22.61,28.14,2/3 same,ttfr=224s (primary run; 1u=1in)
+2026-12-28,ritvikPuranik,ctb-00520638,claude-3d-builds,claude-opus-5.6-medium,2,yes,4765.07,14.07,22.91,28.14,2/3 same,ttfr=178s (acct2 Holiday 2x; 1u=1in)
+2026-12-28,ritvikPuranik,ctb-00520638,claude-3d-builds,claude-opus-5.6-medium,3,yes,4770.78,14.07,22.91,28.14,2/3 same,ttfr=186s (acct2 Holiday 2x; 1u=1in)
 2026-12-28,ritvikPuranik,ctb-00520638,open-maker-local,claude-opus-5-6-medium,1,yes,211659.24,47.47,69.23,110.77,,main@820d374
 2026-12-28,ritvikPuranik,ctb-00520638,open-maker-local,claude-opus-5-6-medium,2,yes,178991.54,47.47,61.32,110.77,,main@820d374
 2026-12-28,ritvikPuranik,ctb-00520638,open-maker-local,claude-opus-5-6-medium,3,yes,203692.95,47.47,61.32,110.77,,main@820d374

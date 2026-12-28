@@ -41,21 +41,21 @@ run_date,contributor,suite,tier,task_id,tool,model,oneshot_pass,accuracy_score,t
 2026-12-28,ritvikPuranik,text2cad-bench,L3,t2c-L3_15,open-maker-local,claude-opus-5-6-medium,yes,,21,17651 tokens + 25094 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 1 version(s); 26s total
 2026-12-27,ritvikPuranik,text2cad-bench,L3,t2c-L3_2,claude-3d-builds,claude-opus-5.6-medium,yes,,162,7% of 5hr Pro session (93%->100%; +3% weekly across 3 L3),0,clean-brep,no,"v1 corrugated fin heat sink 100x13.5x50mm, 21137 mm3; hit 5hr cap after this task"
 2026-12-28,ritvikPuranik,text2cad-bench,L3,t2c-L3_2,open-maker-local,claude-opus-5-6-medium,yes,,22,17488 tokens + 25057 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 1 version(s); 27s total
-,,text2cad-bench,L3,t2c-L3_1,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,text2cad-bench,L3,t2c-L3_1,claude-3d-builds,claude-opus-5.6-medium,yes,,222,~5.5% of 5hr Pro session (acct2 Holiday 2x: 1%->12% / 2 L3; +2% weekly),0,clean-brep,no,"v1 headlight reflector 102.5x289x289mm, 224752 mm3; fixed eq typo to match vertex/focus"
 2026-12-28,ritvikPuranik,text2cad-bench,L3,t2c-L3_1,open-maker-local,claude-opus-5-6-medium,yes,,29,19169 tokens + 25809 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 1 version(s); 36s total
-,,text2cad-bench,L3,t2c-L3_24,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,text2cad-bench,L3,t2c-L3_24,claude-3d-builds,claude-opus-5.6-medium,yes,,166,~5.5% of 5hr Pro session (acct2 Holiday 2x: 1%->12% / 2 L3; +2% weekly),,clean-brep,no,"v1 helical 47-tooth pulley 120x40x120mm, 185183 mm3; STEP only (STL not saved)"
 2026-12-28,ritvikPuranik,text2cad-bench,L3,t2c-L3_24,open-maker-local,claude-opus-5-6-medium,yes,,155,47753 tokens + 114063 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 1 version(s); 167s total; 2 failed draw(s)
-,,benchcad-2.0,task1,bc2-t1-001,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,benchcad-2.0,task1,bc2-t1-001,claude-3d-builds,claude-opus-5.6-medium,yes,vol_ratio=1.001; bbox_err=0.00mm,378,~5.0% of 5hr Pro session (acct2 Holiday 2x: 12%->22% / 2 bc2; +2% weekly),0,clean-brep,no,"v1 cast three-way pipe fitting 85.2x68.5x113.9mm, 97099 mm3"
 2026-12-28,ritvikPuranik,benchcad-2.0,task1,bc2-t1-001,open-maker-local,claude-opus-5-6-medium,yes,vol_ratio=1.021; bbox_err=0.59mm,163,73498 tokens + 131737 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 3 version(s); 248s total
-,,benchcad-2.0,task1,bc2-t1-002,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,benchcad-2.0,task1,bc2-t1-002,claude-3d-builds,claude-opus-5.6-medium,yes,vol_ratio=1.000; bbox_err=0.00mm,308,~5.0% of 5hr Pro session (acct2 Holiday 2x: 12%->22% / 2 bc2; +2% weekly),0,clean-brep,no,"v1 bearing housing plate 272x50x540mm, 4060487 mm3"
 2026-12-28,ritvikPuranik,benchcad-2.0,task1,bc2-t1-002,open-maker-local,claude-opus-5-6-medium,yes,vol_ratio=1.005; bbox_err=0.00mm,87,26192 tokens + 61976 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 1 version(s); 96s total
-,,benchcad-2.0,task2,bc2-t2-001,claude-3d-builds,,,,,,,,,
+2026-12-28,ritvikPuranik,benchcad-2.0,task2,bc2-t2-001,claude-3d-builds,claude-opus-5.6-medium,yes,vol_ratio=1.000; bbox_err=0.00mm,673,4% of 5hr Pro session (acct2 Holiday 2x: 0%->4%; 11%->12% weekly),,clean-brep,no,"26-instance 21-part pneumatic slide roller assembly 219.5x145.5x155.1mm, 371961 mm3 (uploaded step_files.zip due to 20-file UI cap; STEP only)"
 2026-12-28,ritvikPuranik,benchcad-2.0,task2,bc2-t2-001,open-maker-local,claude-opus-5-6-medium,yes,vol_ratio=1.013; bbox_err=1.70mm,354,188553 tokens + 209557 cached,130,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 2 version(s); 438s total
-,,benchcad-2.0,task2,bc2-t2-002,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,benchcad-2.0,task2,bc2-t2-002,claude-3d-builds,claude-opus-5.6-medium,yes,vol_ratio=1.000; bbox_err=0.00mm,312,~1.0% weekly (acct2 Holiday 2x: 7%->11% weekly / 4 bc2 tasks),,clean-brep,no,"Case 002 10-part STEP assembly 730x320x870mm, 9079298 mm3 (STEP only)"
 2026-12-28,ritvikPuranik,benchcad-2.0,task2,bc2-t2-002,open-maker-local,claude-opus-5-6-medium,yes,vol_ratio=0.998; bbox_err=0.00mm,234,74095 tokens + 189333 cached,108,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 1 version(s); 264s total
-,,benchcad-2.0,task3,bc2-t3-001,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,benchcad-2.0,task3,bc2-t3-001,claude-3d-builds,claude-opus-5.6-medium,yes,vol_ratio=0.195; bbox_err=48.70mm,433,~1.0% weekly (acct2 Holiday 2x: 7%->11% weekly / 4 bc2 tasks),0,clean-brep,no,v1 cable chain link 64.8x34.9x16mm (unscaled 4-view input)
 2026-12-28,ritvikPuranik,benchcad-2.0,task3,bc2-t3-001,open-maker-local,claude-opus-5-6-medium,yes,vol_ratio=0.330; bbox_err=33.50mm,112,42245 tokens + 66676 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 2 version(s); 135s total
-,,benchcad-2.0,task3,bc2-t3-002,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,benchcad-2.0,task3,bc2-t3-002,claude-3d-builds,claude-opus-5.6-medium,yes,vol_ratio=3.343; bbox_err=47.56mm,732,~1.0% weekly (acct2 Holiday 2x: 7%->11% weekly / 4 bc2 tasks),0,clean-brep,no,v1 saddle shell with openings 150x98.5x118.3mm (unscaled 4-view input)
 2026-12-28,ritvikPuranik,benchcad-2.0,task3,bc2-t3-002,open-maker-local,claude-opus-5-6-medium,yes,vol_ratio=3.047; bbox_err=20.21mm,165,58263 tokens + 79616 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 2 version(s); 198s total
-,,benchcad-2.0,task4,bc2-t4-001,claude-3d-builds,,,,,,,,,
+2026-12-27,ritvikPuranik,benchcad-2.0,task4,bc2-t4-001,claude-3d-builds,claude-opus-5.6-medium,yes,vol_ratio=0.194; bbox_err=30.00mm,1156,~1.0% weekly (acct2 Holiday 2x: 7%->11% weekly / 4 bc2 tasks),78,clean-brep,no,v1 breather vent plug assembly 40x33.7x40mm (unscaled 4-view + 10 files); STL has 78 open edges
 2026-12-28,ritvikPuranik,benchcad-2.0,task4,bc2-t4-001,open-maker-local,claude-opus-5-6-medium,yes,vol_ratio=0.285; bbox_err=29.70mm,205,83532 tokens + 183362 cached,0,clean-brep,yes,main@820d374 (v0.2.0) on macOS; 1 version(s); 220s total
