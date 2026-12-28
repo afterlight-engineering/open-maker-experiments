@@ -4,15 +4,19 @@ Open-source, reproducible benchmarks comparing [Open Maker](https://open-maker.a
 
 Every experiment includes exact verbatim prompts from public third-party CAD benchmarks, machine-readable scorecards (`scorecard.csv`), raw `.STEP` exports, automated grading scripts (`scripts/grade.py`), and honest verdicts.
 
-## Latest Results (Batch 1: 5 `CADGenBench` Engineering Drawings)
+## Latest Results (Experiment 01: Full 30-Task Software Benchmark + Repeatability)
 
-Scored independently against Hugging Face's private ground-truth `.STEP` files on [`HuggingAI4Engineering/CADGenBench`](https://huggingface.co/spaces/HuggingAI4Engineering/CADGenBench) (both running `Claude Opus 5.6 Medium`, pure 1-shot):
+Pure 1-shot head-to-head across **30 standardized tasks** (`CADGenBench`, `CADTestBench`, `Text2CAD-Bench`, `BenchCAD 2.0`) + **3×3 Repeatability Sub-Test**, both running **`Claude Opus 5.6 (Medium)`** (Open Maker run locally on `main@820d374` with a direct Claude API key on Dec 27, 2026):
 
-- **Ground-truth accuracy (`cad_score`):** Open Maker **`0.850`** vs. Claude 3D Builds **`0.870`** *(within `1.9%`; Open Maker won `124` and `135`, beat Claude on Topology `0.874` vs `0.854`, and tied on Interface Match `0.819` vs `0.820`)*
-- **Speed (5/5 wins for Open Maker):** **`236.6s`** avg vs. **`433.8s`** avg (**1.83× faster**)
-- **Cost:** Open Maker **`303 credits`** hosted (`60.6 cr/task` avg) vs. Claude Pro **`52%` of a 5-hour session** (`9%` of weekly limit) across 5 drawings
+- **1-Shot Pass & B-rep Integrity:** **`30/30` (`100%`) `clean-brep`** on both tools (Open Maker `30/30` inspectable `build123d` Python code vs. Claude `0/30`).
+- **Accuracy (dead heat):**
+  - `CADGenBench` (5 drawings, official HF ground-truth `cad_score`): **Open Maker `0.883`** vs. **Claude 3D Builds `0.870`** (`+1.3%`)
+  - `CADTestBench` (48 B-rep unit tests): **Claude `45/48` (`93.8%`)** vs. **Open Maker `44/48` (`91.7%`)**
+  - `BenchCAD 2.0` (4 dimensioned drawings/assemblies): **Claude `0.00 mm` bbox err (`1.000–1.001` vol)** vs. **Open Maker `0.00–1.70 mm` (`0.998–1.021` vol)**
+- **Speed (`30/30` wins for Open Maker):** **`91.8s` avg TTFR** vs. **`303.5s` avg** (**`3.31×` faster overall**; `7.6×–16.9×` faster on `Text2CAD` L1–L2).
+- **Cost & Throughput:** Open Maker burned **`4.00M` tokens = `$12.49`** (`1,249` credits at `1 cr = $0.01`, `$0.42/task`) non-stop in `~60 min` with zero rate limits; Claude 3D Builds hit the 5-hour Pro rate limit after 21 tasks (`152%` 5-hr / `25%` weekly on Account 1) and required a second Pro account to finish.
 
-Full telemetry, B-rep checks, and official HF HTML/JSON reports: **[batch-01-cadgenbench-report.md](01-claude-3d-builds-vs-open-maker/results/batch-01-cadgenbench-report.md)**
+Full tables, token breakdown, and charts: **[findings.md](01-claude-3d-builds-vs-open-maker/results/findings.md)**
 
 ## Run It Yourself (With Your AI Agent)
 
@@ -28,7 +32,7 @@ See [AGENTS.md](AGENTS.md) for the full agent & contributor instructions.
 
 | # | Experiment | Objective & Inputs | Results & Scorecard | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| `01` | **Claude 3D Builds vs. Open Maker (Pure Software)** | [objective.md](01-claude-3d-builds-vs-open-maker/objective.md) · [sources.md](01-claude-3d-builds-vs-open-maker/input/sources.md) · [prompts.md](01-claude-3d-builds-vs-open-maker/input/prompts.md) | [batch-01-cadgenbench-report.md](01-claude-3d-builds-vs-open-maker/results/batch-01-cadgenbench-report.md) · [scorecard.csv](01-claude-3d-builds-vs-open-maker/results/scorecard.csv) | In Progress (`5/30` scored) |
+| `01` | **Claude 3D Builds vs. Open Maker (Pure Software)** | [objective.md](01-claude-3d-builds-vs-open-maker/objective.md) · [sources.md](01-claude-3d-builds-vs-open-maker/input/sources.md) · [prompts.md](01-claude-3d-builds-vs-open-maker/input/prompts.md) | [findings.md](01-claude-3d-builds-vs-open-maker/results/findings.md) · [scorecard.csv](01-claude-3d-builds-vs-open-maker/results/scorecard.csv) | Complete (`30/30` + repeatability) |
 | `02` | **Physical Manufacturing Benchmark (3D Printing)** | [objective.md](02-physical-manufacturing-benchmark/objective.md) | [scorecard.csv](02-physical-manufacturing-benchmark/results/scorecard.csv) | Ready |
 
 ## Adding a New Experiment
