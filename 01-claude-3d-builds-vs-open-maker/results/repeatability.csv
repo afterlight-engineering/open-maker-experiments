@@ -5,7 +5,7 @@ run_date,contributor,task_id,tool,model,run_num,oneshot_pass,volume_mm3,bbox_x_m
 2026-12-27,JeevanV24,t2c-L1_26,open-maker-local,claude-opus-5.6-medium,1,yes,95425.88,45.00,60.00,60.00,,
 2026-12-27,JeevanV24,t2c-L1_26,open-maker-local,claude-opus-5.6-medium,2,yes,95425.88,45.00,60.00,60.00,,
 2026-12-27,JeevanV24,t2c-L1_26,open-maker-local,claude-opus-5.6-medium,3,yes,95425.88,45.00,60.00,60.00,,
-,,cgb-101,claude-3d-builds,,1,,,,,,,
+2026-12-26,,cgb-101,claude-3d-builds,,1,yes,332191.79,45.00,148.00,200.00,,
 ,,cgb-101,claude-3d-builds,,2,,,,,,,
 ,,cgb-101,claude-3d-builds,,3,,,,,,,
 ,,cgb-101,open-maker-local,,1,,,,,,,

@@ -1,13 +1,13 @@
 run_date,contributor,suite,tier,task_id,tool,model,oneshot_pass,accuracy_score,ttfr_sec,tokens_or_credits,manifold_errors,step_quality,code_inspectable,notes
-,,cadgenbench,drawing,cgb-101,claude-3d-builds,,,,,,,,,
+2026-12-26,,cadgenbench,drawing,cgb-101,claude-3d-builds,claude-opus-5.6-medium,yes,cad_score=0.8901 (iou=0.920; f1=0.984; iface=0.773; topo=1.000),285,~10.4% of 5hr Pro session (52% total / 5; 9% weekly),,clean-brep,no,"200x148x45mm, ~332200 mm3"
 ,,cadgenbench,drawing,cgb-101,open-maker-local,,,,,,,,,
-,,cadgenbench,drawing,cgb-112,claude-3d-builds,,,,,,,,,
+2026-12-26,,cadgenbench,drawing,cgb-112,claude-3d-builds,claude-opus-5.6-medium,yes,cad_score=0.9813 (iou=0.983; f1=0.999; iface=0.962; topo=1.000),364,~10.4% of 5hr Pro session (52% total / 5; 9% weekly),,clean-brep,no,"v3 55mm link bracket, ~6044 mm3"
 ,,cadgenbench,drawing,cgb-112,open-maker-local,,,,,,,,,
-,,cadgenbench,drawing,cgb-124,claude-3d-builds,,,,,,,,,
+2026-12-26,,cadgenbench,drawing,cgb-124,claude-3d-builds,claude-opus-5.6-medium,yes,cad_score=0.8984 (iou=0.951; f1=0.969; iface=0.939; topo=0.694),662,~10.4% of 5hr Pro session (52% total / 5; 9% weekly),,clean-brep,no,v2 pocketed link arm 198.8x40x74.4mm
 ,,cadgenbench,drawing,cgb-124,open-maker-local,,,,,,,,,
-,,cadgenbench,drawing,cgb-135,claude-3d-builds,,,,,,,,,
+2026-12-26,,cadgenbench,drawing,cgb-135,claude-3d-builds,claude-opus-5.6-medium,yes,cad_score=0.7042 (iou=0.609; f1=0.933; iface=0.490; topo=1.000),258,~10.4% of 5hr Pro session (52% total / 5; 9% weekly),,clean-brep,no,v1 slotted channel frame bracket 254x114x40mm
 ,,cadgenbench,drawing,cgb-135,open-maker-local,,,,,,,,,
-,,cadgenbench,drawing,cgb-148,claude-3d-builds,,,,,,,,,
+2026-12-26,,cadgenbench,drawing,cgb-148,claude-3d-builds,claude-opus-5.6-medium,yes,cad_score=0.8739 (iou=0.982; f1=0.938; iface=0.938; topo=0.574),600,~10.4% of 5hr Pro session (52% total / 5; 9% weekly),,clean-brep,no,v3 ribbed housing
 ,,cadgenbench,drawing,cgb-148,open-maker-local,,,,,,,,,
 ,,cadtestbench,detailed,ctb-00520638,claude-3d-builds,,,,,,,,,
 2026-12-27,JeevanV24,cadtestbench,detailed,ctb-00520638,open-maker-local,claude-opus-5.6-medium,yes,14/15 (93.3%; 1u=100mm),37,11241 tokens + 38946 cached,0,clean-brep,yes,v0.2.0 on Windows 11; 1 version(s); 50s in all
