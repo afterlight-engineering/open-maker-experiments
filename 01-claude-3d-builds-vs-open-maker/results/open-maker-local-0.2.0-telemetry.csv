@@ -1,7 +1,4 @@
 task_id,run,started_utc,tool,open_maker,agent,model,thinking,messages_sent,ttfr_sec,total_sec,versions_saved,failed_drawings,tokens_input,tokens_cache_write,tokens_cache_read,tokens_output,tokens_total,model_exported
-cgb-101,1,2026-12-27T14:52:32.942Z,open-maker-local,0.2.0,Claude Code 2.1.355,claude-opus-5-6,medium,1,97,109.9,1,1,8,16060,75067,10008,101143,yes
-cgb-101,2,2026-12-27T14:54:38.561Z,open-maker-local,0.2.0,Claude Code 2.1.355,claude-opus-5-6,medium,1,77.7,91.5,1,0,6,14332,50332,8365,73035,yes
-cgb-101,3,2026-12-27T14:56:26.346Z,open-maker-local,0.2.0,Claude Code 2.1.355,claude-opus-5-6,medium,1,67.1,81.2,1,0,6,13068,49065,7140,69279,yes
 ctb-00520638,1,2026-12-27T14:17:09.524Z,open-maker-local,0.2.0,Claude Code 2.1.355,claude-opus-5-6,medium,1,37.1,50.3,1,0,6,6633,38946,4602,50187,yes
 ctb-00520638,2,2026-12-27T14:49:56.773Z,open-maker-local,0.2.0,Claude Code 2.1.355,claude-opus-5-6,medium,1,64.4,76.1,1,0,6,9295,41589,7022,57912,yes
 ctb-00520638,3,2026-12-27T14:51:19.859Z,open-maker-local,0.2.0,Claude Code 2.1.355,claude-opus-5-6,medium,1,55.6,66.2,1,0,6,8503,40868,6105,55482,yes
