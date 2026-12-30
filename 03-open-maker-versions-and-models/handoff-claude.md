@@ -69,7 +69,7 @@ ls 01-claude-3d-builds-vs-open-maker/input/assets/benchcad2/task1/cases/case001/
 ```
 
 **Before starting any paid API runs, confirm with the user:**
-- `ANTHROPIC_API_KEY` is present and funded (60 Track A runs across `claude-opus-5-6` + `claude-sonnet-5-6`, plus 15 Track B edits, will cost roughly **$20–$35** in Anthropic API spend; Exp 01 averaged `$0.42` per Opus task).
+- `ANTHROPIC_API_KEY` is present and funded (40 Track A runs across `claude-opus-5-6` + `claude-sonnet-5-6` on `G1`/`G2`, plus 15 Track B edits on `G1`/`G2`/`G3`, will cost roughly **$15–$25** in Anthropic API spend; Exp 01 averaged `$0.42` per Opus task).
 - If `benchcad2/` is missing, ask the user whether they want to download `task1/cases/case001`, `task2/cases/case001`, and `task2/cases/case002` from `https://huggingface.co/datasets/BenchCAD/benchcad-2.0-public` now, or proceed with the **7 non-BenchCAD tasks** first (`cgb-101`, `cgb-124`, `ctb-00520638`, `ctb-00009529`, `t2c-L1_26`, `t2c-L2_45`, `t2c-L3_24`).
 - Ask for their GitHub handle for the `contributor` column in the CSVs.
 
@@ -81,7 +81,7 @@ ls 01-claude-3d-builds-vs-open-maker/input/assets/benchcad2/task1/cases/case001/
 | :--- | :--- | :---: | :---: |
 | **`G1-v0.3.0`** | `claude-opus-5-6`, `claude-sonnet-5-6` | 10 × 2 = 20 runs | 5 tasks, `claude-opus-5-6` only |
 | **`G2-pr121`** | `claude-opus-5-6`, `claude-sonnet-5-6` | 10 × 2 = 20 runs | 5 tasks, `claude-opus-5-6` only |
-| **`G3-pr121-pr114`** | `claude-opus-5-6`, `claude-sonnet-5-6` | 10 × 2 = 20 runs | 5 tasks, `claude-opus-5-6` only |
+| **`G3-pr121-pr114`** | *(planner only — zero LLM calls)* | **Skipped** *(PR `#114` only runs on edits)* | 5 tasks (`/verify` planner) |
 
 *(Note: `G0` (`v0.2.0+4`, `820d374`) is already logged for `claude-opus-5-6` in Experiment 01.)*
 
@@ -148,7 +148,7 @@ POST /api/ai
 
 `ANTHROPIC_API_KEY` is read from the environment; don't send `api_key`. Switch web look-up off with `POST /api/ai/looks-up` `{"on": false}` and check that it answers `{"on": false}`. Then call `POST /api/ai/look` with `{}` and check that the `api-key` entry is chosen, with that model and thinking level, before running any tasks.
 
-### D. Execute Each Track A Task (Strictly 1-Shot)
+### D. Execute Each Track A Task (Strictly 1-Shot — `G1` & `G2` Only)
 For each of the 10 tasks in [input/prompts.md](input/prompts.md):
 1. **Upload assets (if any):** For every input file (`input.png`, or all files inside `benchcad2/.../input/`), send:
    - `POST /api/files`
