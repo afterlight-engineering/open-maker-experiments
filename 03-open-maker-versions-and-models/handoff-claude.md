@@ -18,11 +18,33 @@
 
 | Platform Group | Branch on `afterlight-engineering/open-maker` | Commit | Expected `build123d` |
 | :--- | :--- | :--- | :---: |
-| `G1-v0.3.0` | `main` | `e05ffdb` | `0.11.1` |
-| `G2-pr121` | `bench/exp03-g2` | `TBD` | `0.15.0` |
-| `G3-pr121-pr114` | `bench/exp03-g3` | `TBD` | `0.15.0` |
+| `G1-v0.3.0` | [`main`](https://github.com/afterlight-engineering/open-maker/tree/e05ffdb) | `e05ffdb` | `0.11.1` |
+| `G2-pr121` | [`bench/exp03-g2`](https://github.com/afterlight-engineering/open-maker/tree/bench/exp03-g2) | `e7f115a` | `0.15.0` |
+| `G3-pr121-pr114` | `bench/exp03-g3` | **pending** | `0.15.0` |
 
-If either commit above still reads `TBD`, run `G1` only and then **STOP**. `G2` and `G3` merge PRs that conflict with `main`. Ritvik resolves those conflicts once (see [objective.md](objective.md#2-platform-version-groups-control--treatment-matrix)), so that both testers run the exact same code.
+While a commit reads **pending**, skip that group: run the others, and say in your handback which group was left out. `G3` is pending until PR `#114` is rebased onto `bench/exp03-g2`, because #114 carries its own earlier copy of #121's code.
+
+`G2` and `G3` merge PRs that conflict with `main`. Those conflicts were resolved once, on these branches (see [objective.md](objective.md#2-platform-version-groups-control--treatment-matrix)), so that every tester runs the exact same code.
+
+### Fixed for every tester
+Everything below is the same for Faisal, Ritvik and anyone else. Don't change any of it; if one can't be kept, **STOP** and say which.
+
+| What | Fixed to |
+| :--- | :--- |
+| Open Maker code | the commits in *Pinned builds*; `uv sync` installs exactly `uv.lock`, including `build123d` and the `anthropic` SDK |
+| Python | `3.14`, from the repo's `.python-version` |
+| Models | `claude-opus-5-6` and `claude-sonnet-5-6`, exactly these IDs, never an alias |
+| Thinking | `medium` |
+| Provider | Open Maker's `api-key` AI with the tester's own `ANTHROPIC_API_KEY`; no Claude Code, no hosted credits |
+| Web look-up | **off** on every group: `POST /api/ai/looks-up` `{"on": false}` before the first task. `G0` had no web look-up, and a search makes runs differ |
+| Settings and designs | new, empty folders under `/tmp/om-exp03/<platform_group>/`; no plugins installed, nothing changed on the page |
+| Prompts and files | byte-for-byte from [input/prompts.md](input/prompts.md) and the listed assets |
+| Order | groups `G1` → `G2` → `G3`; in each, Opus then Sonnet; tasks in the order of [input/prompts.md](input/prompts.md); one task at a time |
+| Attempts | one per task. A run that ends in an error is logged as it is, never run again |
+| Track B base designs | the saved designs in [input/track-b-bases/](input/track-b-bases/), never made again (see 4.E) |
+| Grading | sections 4–5 of this file; `accuracy_score` is filled in by Ritvik alone, from the zips |
+
+What can't be the same is written down instead: put the machine in `notes` of the first row of each group (e.g. `MacBook Pro M3 Pro 36 GB, macOS 26.2`), since it changes `ttfr_sec`.
 
 ---
 
@@ -46,7 +68,7 @@ ls 01-claude-3d-builds-vs-open-maker/input/assets/benchcad2/task1/cases/case001/
 ```
 
 **Before starting any paid API runs, confirm with the user:**
-- `ANTHROPIC_API_KEY` is present and funded (60 Track A runs across `claude-opus-5-6` + `claude-sonnet-5-6`, plus 2 base designs and 15 Track B edits, will cost roughly **$20–$35** in Anthropic API spend; Exp 01 averaged `$0.42` per Opus task).
+- `ANTHROPIC_API_KEY` is present and funded (60 Track A runs across `claude-opus-5-6` + `claude-sonnet-5-6`, plus 15 Track B edits, will cost roughly **$20–$35** in Anthropic API spend; Exp 01 averaged `$0.42` per Opus task).
 - If `benchcad2/` is missing, ask the user whether they want to download `task1/cases/case001`, `task2/cases/case001`, and `task2/cases/case002` from `https://huggingface.co/datasets/BenchCAD/benchcad-2.0-public` now, or proceed with the **7 non-BenchCAD tasks** first (`cgb-101`, `cgb-124`, `ctb-00520638`, `ctb-00009529`, `t2c-L1_26`, `t2c-L2_45`, `t2c-L3_24`).
 - Ask for their GitHub handle for the `contributor` column in the CSVs.
 
@@ -121,7 +143,7 @@ POST /api/ai
 {"id": "api-key", "model": "claude-opus-5-6", "thinking": "medium"}
 ```
 
-`ANTHROPIC_API_KEY` is read from the environment; don't send `api_key`. Then call `POST /api/ai/look` with `{}` and check that the `api-key` entry is chosen, with that model and thinking level, before running any tasks.
+`ANTHROPIC_API_KEY` is read from the environment; don't send `api_key`. Switch web look-up off with `POST /api/ai/looks-up` `{"on": false}` and check that it answers `{"on": false}`. Then call `POST /api/ai/look` with `{}` and check that the `api-key` entry is chosen, with that model and thinking level, before running any tasks.
 
 ### D. Execute Each Track A Task (Strictly 1-Shot)
 For each of the 10 tasks in [input/prompts.md](input/prompts.md):
@@ -173,8 +195,8 @@ Example (shape only, not real numbers):
 ```
 
 ### E. Execute Track B (5 Verified-Edit Tasks on `G1`, `G2`, `G3`, `claude-opus-5-6` only)
-1. **Base designs, once, on `G1`:** with `claude-opus-5-6` selected, send the `ve-01` and `ve-02` base design prompts from [input/prompts.md](input/prompts.md), each as a fresh design. Don't log them as Track A rows.
-2. **Give every group the same base designs:** while `G2`'s (then `G3`'s) Open Maker is **not** running, copy the two design folders `/tmp/om-exp03/G1-v0.3.0/designs/<design_id>/` into `/tmp/om-exp03/<platform_group>/designs/`. After starting it, `GET /api/designs/<design_id>` must list the same versions. If it doesn't, **STOP** and report it.
+1. **Base designs come from this repo.** [input/track-b-bases/](input/track-b-bases/) holds the two saved design folders, `ve-01/<design_id>/` and `ve-02/<design_id>/`, made once on `G1` with `claude-opus-5-6` from the base design prompts. Every tester uses these, so every edit starts from the same geometry. If the folder isn't there yet, skip Track B and say so in your handback.
+2. **Give every group the base designs:** while that group's Open Maker is **not** running, copy both `<design_id>/` folders into `/tmp/om-exp03/<platform_group>/designs/`. After starting it, `GET /api/designs/<design_id>` must list the same versions. If it doesn't, **STOP** and report it.
 3. **One copy per task:** each edit starts from an untouched base. Before `ve-01`, `ve-02`, `ve-03` and `ve-04`, make a copy with `POST /api/designs/duplicate` `{"design": "<base design_id>"}` and edit the copy (`ve-01` and `ve-03` copy the `ve-01` base; `ve-02` and `ve-04` copy the `ve-02` base).
 4. **Send the edit prompt** via `POST /api/say` with `{"message": "<exact verbatim edit prompt>", "design": "<copy's id>"}`. One message, no follow-ups.
 5. **`ve-03` lock:**

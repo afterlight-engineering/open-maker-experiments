@@ -17,11 +17,14 @@ Measure how **Open Maker platform upgrades** (kernel, parametric core, and verif
 | **`G3`** | **Full Stack (`+PR #121 + PR #114`)** | `bench/exp03-g3` = `bench/exp03-g2` + PR `#114` (`verified-local-edits`) | Full parametric core (`#121`) + deterministic local verified-edit planner, geometry verification, and read-only Design Intelligence (`#114`). | **Active (Track A + B)** |
 
 ### Building `G2` and `G3` (Ritvik, once, before anyone runs them)
-PR `#121` doesn't merge cleanly onto `main@e05ffdb` (conflicts in `open_maker/server.py`, `open_maker/page/index.html`, the built `Scene-*.js` files and `CHANGELOG.md`), and PR `#114` conflicts with PR `#121` in about ten files (`designs.py`, `engine/*`, `box/run_design.py`, …). So nobody merges them on their own machine. Ritvik resolves the conflicts once, rebuilds the page (`cd web && npm ci && npm run build`), checks that the tests pass, and pushes:
-- `bench/exp03-g2`: `main@e05ffdb` + PR `#121`
-- `bench/exp03-g3`: `bench/exp03-g2` + PR `#114`
+PR `#121` doesn't merge cleanly onto `main@e05ffdb` (conflicts in `open_maker/server.py`, `open_maker/page/index.html`, the built `Scene-*.js` files and `CHANGELOG.md`), and PR `#114` conflicts with PR `#121` in about ten files (`designs.py`, `engine/*`, `box/run_design.py`, …). So nobody merges them on their own machine. The conflicts are resolved once, on two branches of `afterlight-engineering/open-maker`:
+- [`bench/exp03-g2`](https://github.com/afterlight-engineering/open-maker/tree/bench/exp03-g2) (`e7f115a`): `main@e05ffdb` + PR `#121` (`f636037`). Its merge commit says how each conflict was resolved; the page was rebuilt from the merged `web/`.
+- `bench/exp03-g3`: **pending**. PR `#114` carries its own earlier copy of #121's parametric core (still on `build123d 0.11.1`), so merging the two gives 133 conflicts in 45 files. #114 is to be rebased onto `bench/exp03-g2` by its author; that result becomes `bench/exp03-g3`.
 
-Then Ritvik writes both short SHAs into the *Pinned builds* table of [handoff-claude.md](handoff-claude.md#pinned-builds), and every tester and model runs exactly those commits. A conflict resolution is part of what's being measured, so each merge commit message says how its conflicts were resolved.
+Their commits are in the *Pinned builds* table of [handoff-claude.md](handoff-claude.md#pinned-builds), and every tester and model runs exactly those commits. Everything else that has to be the same for every tester is in its [*Fixed for every tester*](handoff-claude.md#fixed-for-every-tester) table.
+
+### Track B base designs (Ritvik, once)
+On `G1` with `claude-opus-5-6`, send the `ve-01` and `ve-02` base design prompts, each as a fresh design, then commit each design's folder, unchanged and under its own name, as `input/track-b-bases/ve-01/<design_id>/` and `input/track-b-bases/ve-02/<design_id>/`. Every tester edits copies of these, never new ones.
 
 ---
 
