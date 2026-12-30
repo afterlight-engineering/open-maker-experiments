@@ -34,6 +34,7 @@ See [AGENTS.md](AGENTS.md) for the full agent & contributor instructions.
 | :--- | :--- | :--- | :--- | :--- |
 | `01` | **Claude 3D Builds vs. Open Maker (Pure Software)** | [objective.md](01-claude-3d-builds-vs-open-maker/objective.md) · [sources.md](01-claude-3d-builds-vs-open-maker/input/sources.md) · [prompts.md](01-claude-3d-builds-vs-open-maker/input/prompts.md) | [findings.md](01-claude-3d-builds-vs-open-maker/results/findings.md) · [scorecard.csv](01-claude-3d-builds-vs-open-maker/results/scorecard.csv) | Complete (`30/30` + repeatability) |
 | `02` | **Physical Manufacturing Benchmark (3D Printing)** | [objective.md](02-physical-manufacturing-benchmark/objective.md) | [scorecard.csv](02-physical-manufacturing-benchmark/results/scorecard.csv) | Ready |
+| `03` | **Open Maker Versions × LLM Families** | [objective.md](03-open-maker-versions-and-models/objective.md) · [prompts.md](03-open-maker-versions-and-models/input/prompts.md) · [handoff-claude.md](03-open-maker-versions-and-models/handoff-claude.md) | [scorecard.csv](03-open-maker-versions-and-models/results/scorecard.csv) · [verified-edits.csv](03-open-maker-versions-and-models/results/verified-edits.csv) | Ready |
 
 ## Adding a New Experiment
 Copy `_template/` to `03-<short-name>/`, fill in `objective.md` and `input/prompts.md`, and keep raw screen recordings in `media/` (gitignored).
