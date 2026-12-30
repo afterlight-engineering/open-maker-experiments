@@ -11,10 +11,17 @@ Measure how **Open Maker platform upgrades** (kernel, parametric core, and verif
 
 | Group ID | Build Name | Repo Ref / Stack | What It Tests | Status in Exp 03 |
 | :--- | :--- | :--- | :--- | :--- |
-| **`G0`** | **Baseline (`v0.2.0`)** | `v0.2.0` (`820d374`) | Historical Exp 01 baseline (`claude-opus-5-6` 30/30 already logged in `01-claude-3d-builds-vs-open-maker/results/scorecard.csv`). | Reference baseline |
+| **`G0`** | **Baseline (`v0.2.0+4`)** | `main@820d374` (4 commits after the `v0.2.0` tag) | Historical Exp 01 baseline (`claude-opus-5-6` 30/30 already logged in `01-claude-3d-builds-vs-open-maker/results/scorecard.csv`). | Reference baseline |
 | **`G1`** | **Current Main (`v0.3.0`)** | `main` (`e05ffdb`) | Latest `main`: web size lookup (`#46`), universal size slider (`#56`), local Orca/Bambu slicing (`#109`/`#110`), AR view (`#33`), hosted sign-in (`#116`). | **Active (Track A + B)** |
-| **`G2`** | **Parametric Core (`+PR #121`)** | `main` + PR `#121` (`feature/parametric-core`) | Upgrades CAD kernel to **`build123d 0.15.0` + `nanocct 8.0.2.2`**, lifts 12-part named-assembly cap, adds linked parameter relationships & size locks, NIST STEP integrity checks, and `docs/component-recipes.md`. | **Active (Track A + B)** |
-| **`G3`** | **Full Stack (`+PR #121 + PR #114`)** | `main` + PR `#121` + PR `#114` (`verified-local-edits`) | Full parametric core (`#121`) + deterministic local verified-edit planner, geometry verification, and read-only Design Intelligence (`#114`). | **Active (Track A + B)** |
+| **`G2`** | **Parametric Core (`+PR #121`)** | `bench/exp03-g2` = `main` + PR `#121` (`feature/parametric-core`) | Upgrades CAD kernel to **`build123d 0.15.0` + `nanocct 8.0.2.2`**, lifts 12-part named-assembly cap, adds linked parameter relationships & size locks, NIST STEP integrity checks, and `docs/component-recipes.md`. | **Active (Track A + B)** |
+| **`G3`** | **Full Stack (`+PR #121 + PR #114`)** | `bench/exp03-g3` = `bench/exp03-g2` + PR `#114` (`verified-local-edits`) | Full parametric core (`#121`) + deterministic local verified-edit planner, geometry verification, and read-only Design Intelligence (`#114`). | **Active (Track A + B)** |
+
+### Building `G2` and `G3` (Ritvik, once, before anyone runs them)
+PR `#121` doesn't merge cleanly onto `main@e05ffdb` (conflicts in `open_maker/server.py`, `open_maker/page/index.html`, the built `Scene-*.js` files and `CHANGELOG.md`), and PR `#114` conflicts with PR `#121` in about ten files (`designs.py`, `engine/*`, `box/run_design.py`, …). So nobody merges them on their own machine. Ritvik resolves the conflicts once, rebuilds the page (`cd web && npm ci && npm run build`), checks that the tests pass, and pushes:
+- `bench/exp03-g2`: `main@e05ffdb` + PR `#121`
+- `bench/exp03-g3`: `bench/exp03-g2` + PR `#114`
+
+Then Ritvik writes both short SHAs into the *Pinned builds* table of [handoff-claude.md](handoff-claude.md#pinned-builds), and every tester and model runs exactly those commits. A conflict resolution is part of what's being measured, so each merge commit message says how its conflicts were resolved.
 
 ---
 
@@ -66,4 +73,5 @@ Tests post-creation editing on saved parametric designs:
 - **Logging:**
   - Track A rows → [results/scorecard.csv](results/scorecard.csv)
   - Track B rows → [results/verified-edits.csv](results/verified-edits.csv)
-  - Local raw exports (gitignored) → `results/runs/<platform_group>/<model>/<task_id>/` (`model.step`, `model.3mf`, `design.py`, `screenshot.png`).
+  - Local raw exports (gitignored) → `results/runs/<platform_group>/<model>/<task_id>/` (`model.step`, `model.3mf`, `design.py`, `events.jsonl`).
+- **Tokens:** Open Maker doesn't report them. Claude runs measure them with [scripts/token_meter.py](scripts/token_meter.py), which sits between Open Maker and the Anthropic API (`ANTHROPIC_BASE_URL`). GPT and open-weight runs need their provider's per-request usage instead.
