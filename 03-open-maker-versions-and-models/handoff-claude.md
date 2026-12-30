@@ -20,9 +20,9 @@
 | :--- | :--- | :--- | :---: |
 | `G1-v0.3.0` | [`main`](https://github.com/afterlight-engineering/open-maker/tree/e05ffdb) | `e05ffdb` | `0.11.1` |
 | `G2-pr121` | [`bench/exp03-g2`](https://github.com/afterlight-engineering/open-maker/tree/bench/exp03-g2) | `e7f115a` | `0.15.0` |
-| `G3-pr121-pr114` | `bench/exp03-g3` | **pending** | `0.15.0` |
+| `G3-pr121-pr114` | [`bench/exp03-g3`](https://github.com/afterlight-engineering/open-maker/tree/bench/exp03-g3) | `67be8a3` | `0.15.0` |
 
-While a commit reads **pending**, skip that group: run the others, and say in your handback which group was left out. `G3` is pending until PR `#114` is rebased onto `bench/exp03-g2`, because #114 carries its own earlier copy of #121's code.
+While a commit reads **pending**, skip that group: run the others, and say in your handback which group was left out.
 
 `G2` and `G3` merge PRs that conflict with `main`. Those conflicts were resolved once, on these branches (see [objective.md](objective.md#2-platform-version-groups-control--treatment-matrix)), so that every tester runs the exact same code.
 
@@ -39,6 +39,7 @@ Everything below is the same for Faisal, Ritvik and anyone else. Don't change an
 | Web look-up | **off** on every group: `POST /api/ai/looks-up` `{"on": false}` before the first task. `G0` had no web look-up, and a search makes runs differ |
 | Settings and designs | new, empty folders under `/tmp/om-exp03/<platform_group>/`; no plugins installed, nothing changed on the page |
 | Prompts and files | byte-for-byte from [input/prompts.md](input/prompts.md) and the listed assets |
+| `G3` switch | `G3` always starts with `OPEN_MAKER_VERIFIED_EDITS=1` (see 4.B); `G1` and `G2` never do |
 | Order | groups `G1` → `G2` → `G3`; in each, Opus then Sonnet; tasks in the order of [input/prompts.md](input/prompts.md); one task at a time |
 | Attempts | one per task. A run that ends in an error is logged as it is, never run again |
 | Track B base designs | the saved designs in [input/track-b-bases/](input/track-b-bases/), never made again (see 4.E) |
@@ -125,6 +126,8 @@ It writes one JSON line per Anthropic call: `at` (Unix time), `model`, `input_to
 # Start with isolated designs + settings and stdin-secret auth:
 # Pass a 32-char random secret on stdin line 1 (keep stdin open while running),
 # and send header `X-Afterlight-App: <secret>` on every HTTP request.
+# On G3 only, put OPEN_MAKER_VERIFIED_EDITS=1 in front as well: without it PR #114's verified edits
+# and /api/verified-review are switched off, and G3 behaves like G2.
 ANTHROPIC_BASE_URL=http://127.0.0.1:8790 uv run open-maker \
   --no-browser \
   --port 0 \
@@ -199,6 +202,7 @@ Example (shape only, not real numbers):
 2. **Give every group the base designs:** while that group's Open Maker is **not** running, copy both `<design_id>/` folders into `/tmp/om-exp03/<platform_group>/designs/`. After starting it, `GET /api/designs/<design_id>` must list the same versions. If it doesn't, **STOP** and report it.
 3. **One copy per task:** each edit starts from an untouched base. Before `ve-01`, `ve-02`, `ve-03` and `ve-04`, make a copy with `POST /api/designs/duplicate` `{"design": "<base design_id>"}` and edit the copy (`ve-01` and `ve-03` copy the `ve-01` base; `ve-02` and `ve-04` copy the `ve-02` base).
 4. **Send the edit prompt** via `POST /api/say` with `{"message": "<exact verbatim edit prompt>", "design": "<copy's id>"}`. One message, no follow-ups.
+   - **On `G3`**, send it through PR #114's verified path instead: `{"message": "/verify <exact verbatim edit prompt>", "design": "<copy's id>", "shown": <shown version>, "verifiedEdit": true}`. This path reads the prompt with a fixed English grammar, never asks a model, and saves only if its measurements pass. So on `G3`, Track B measures the planner and not Claude: `tokens` are `0`, and `notes` starts with `verified path`. If it answers with a question (`questions` event) or refuses, that is the result: log `edit_passed=no` and its words in `notes`, and don't answer.
 5. **`ve-03` lock:**
    - On `G2` and `G3`, before the edit, lock every size of the shown version that sets the standoff spacing. The sizes are the keys of `sizes` in `GET /api/designs/<id>/<shown version>`; their names differ per design, so pick the ones whose values are `40` and `70`. Lock each one with `POST /api/size-lock` `{"design": "<id>", "number": <shown version>, "name": "<size name>", "locked": true}`. If no size has those values, log the row with `invalid_edit_rejected=n/a` and say so in `notes`.
    - On `G1` there is no lock: send the edit without one, as the control, and log what happened.
