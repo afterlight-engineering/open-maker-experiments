@@ -21,12 +21,14 @@ Take the exported `.3mf` files generated in [Experiment 01](../01-claude-3d-buil
 
 ## 4. Priority Prints
 Input `.3mf` files live in `input/assets/` (copied from Experiment 01 outputs).
+`print-04` starts from a written prompt instead, given to each tool once in a fresh session: see [input/prompts.md](input/prompts.md).
 
 | Print ID | Part | What to Test in Hand |
 | :--- | :--- | :--- |
 | `print-01-aa-box` | 4x AA battery box with sliding lid | Do 4 AA batteries fit? Does the lid slide smoothly, jam/weld shut, or rattle loose? Measure clearances with calipers. |
 | `print-02-phone-hinge` | Print-in-place folding phone stand | Prints flat without supports? Does the hinge break free and swing smoothly off the bed, or fuse/snap? Does it hold a real phone without tipping? |
 | `print-03-hook` *(optional)* | Under-desk headphone hook | Clips cleanly onto a desk edge and holds headphones without slipping or flexing? |
+| `print-04-magsafe-stand` | Desk stand for an iPhone 17 with Apple's 25 W MagSafe charger pressed in, cable out the back | Does the charger press in fully and stay put when the phone comes off (10 times)? Does the cable run through and come out at the back, with the stand sitting flat? Does the phone charge at a slight angle without tipping? |
 
 ## 5. Quick Phone Filming Guide (3 Clips, ~15s Each)
 Drop raw clips in `media/` (gitignored) or send directly — **phone at 4K 60fps, bright desk lamp, plain background, audio ON** (the real click/snap sound is gold):
@@ -35,4 +37,4 @@ Drop raw clips in `media/` (gitignored) or send directly — **phone at 4K 60fps
 3. **Real-world use (10s):** Drop 4 AA batteries into the box / rest a real phone on the stand.
 
 ## 6. Logging Results
-Record physical measurements in [results/scorecard.csv](results/scorecard.csv), save caliper/print photos in `results/runs/<print-id>/{claude,open-maker}/`, and summarize takeaways in [results/findings.md](results/findings.md).
+Record physical measurements in [results/scorecard.csv](results/scorecard.csv) (`settings_in_3mf`: the print settings the tool's own 3MF carries, if any, since giving them is part of the job; `runner_feedback`: the runner's own impressions, kept apart from the measured columns), save caliper/print photos in `results/runs/<print-id>/{claude,open-maker}/`, and summarize takeaways in [results/findings.md](results/findings.md).
