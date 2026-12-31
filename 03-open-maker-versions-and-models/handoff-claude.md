@@ -100,7 +100,7 @@ git fetch origin <BRANCH>
 git checkout --detach <SHA>
 test "$(git rev-parse --short HEAD)" = "<SHA>" || echo "STOP: wrong commit"
 uv sync
-uv run python -c "import build123d; assert build123d.__version__ == '<VERSION>', build123d.__version__; print('OK:', build123d.__version__)"
+uv run python -c "import importlib.metadata; v = importlib.metadata.version('build123d'); assert v == '<VERSION>', v; print('OK:', v)"
 ```
 
 Use `<SHA>` as `om_commit` in every CSV row for that group.
@@ -150,11 +150,9 @@ POST /api/ai
 
 ### D. Execute Each Track A Task (Strictly 1-Shot — `G1` & `G2` Only)
 For each of the 10 tasks in [input/prompts.md](input/prompts.md):
-1. **Upload assets (if any):** For every input file (`input.png`, or all files inside `benchcad2/.../input/`), send:
-   - `POST /api/files`
-   - Headers: `Content-Type: application/octet-stream`, `X-File-Name: <basename>`, `Content-Length: <bytes>`
-   - Body: raw file bytes
-   - Collect the returned uploaded file IDs from `response["data"]`.
+1. **Upload assets (if any):**
+   - For tasks with `<= 10` files (`cgb-101`, `cgb-124`, `bc2-t1-001`), send each file via `POST /api/files` (`Content-Type: application/octet-stream`, `X-File-Name: <basename>`, `Content-Length: <bytes>`) and collect `response["data"]["file"]["id"]`.
+   - **Important for `bc2-t2-001` (23 files) and `bc2-t2-002` (12 files):** Open Maker enforces `MAX_FILES = 10` per message (`HTTP 422` if you upload >10 files individually). Attach the task's `input/` directory as a **single folder** via `POST /api/files/folder` `{}` (headlessly, wrap Open Maker's launch to override `open_maker.folder_for_ai.choose` to return that directory `Path`, then pass the returned single `file.id` in `files`).
 2. **Send verbatim 1-shot prompt:**
    - `POST /api/say`
    - Headers: `Content-Type: application/json`

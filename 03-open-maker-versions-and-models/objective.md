@@ -42,6 +42,7 @@ On `G1` with `claude-opus-5-6`, send the `ve-01` and `ve-02` base design prompts
 | **GPT (Azure)** | `gpt-6.3-astra` (`2026-12-11`) | `medium` | `opencode` (Azure AI Foundry API key) | Track A: **`G1`, `G2`** · Track B: **`G1`, `G2`** | Yes | Ritvik |
 | **GPT (Azure)** | `gpt-6.2-sol` (`2026-11-17`) | `medium` | `opencode` (Azure AI Foundry API key) | Track A: **`G1`, `G2`** | Yes | Ritvik |
 | **Open-Weight (Azure)** | `Kimi-K3.1-Pro` (`2026-11-04`) | default | `opencode` (Azure AI Foundry Serverless) | Track A: **`G1`, `G2`** | Yes | Ritvik |
+| **Open-Weight (Azure)** | `qwen4-max` (`FW-Qwen4-Max`) | default | `opencode` (Azure AI Foundry Serverless) | Track A: **`G1`, `G2`** | Yes | Ritvik |
 | **Open-Weight (Azure)** | `DeepSeek-V4-Pro` (`2026-04-23`) | default | `opencode` (Azure AI Foundry Serverless) | Track A (5 text tasks): **`G1`, `G2`** | No (text-only)* | Ritvik |
 
 *\*Note on Open Maker provider plumbing (`open_maker/ai/api_key.py` & `known.py`): Open Maker's built-in `api-key` mode only speaks the Anthropic SDK. Both GPT and open-weight models run via your single **Azure AI Foundry** key through Open Maker's native `codex` (Azure OpenAI provider) or `opencode` ACP bridges. Any text-only open-weight model should run text suites (`CADTestBench` + `Text2CAD-Bench`) and be marked `vision=no` in `notes`.*
