@@ -81,3 +81,13 @@ Tests post-creation editing on saved parametric designs:
   - Track B rows → [results/verified-edits.csv](results/verified-edits.csv)
   - Local raw exports (gitignored) → `results/runs/<platform_group>/<model>/<task_id>/` (`model.step`, `model.3mf`, `design.py`, `events.jsonl`).
 - **Tokens:** Open Maker doesn't report them. Claude runs measure them with [scripts/token_meter.py](scripts/token_meter.py), which sits between Open Maker and the Anthropic API (`ANTHROPIC_BASE_URL`). GPT and open-weight runs need their provider's per-request usage instead.
+
+---
+
+## 6. Screening Scope & Planned Next Steps
+Experiment 03 intentionally uses a **10-task stratified screening slice** (Track A) plus **5 verified-edit tasks** (Track B) so 6 models across multiple Open Maker builds can be evaluated reproducibly at reasonable API cost and wall-clock time. Planned follow-on expansions build directly on these results:
+
+1. **Full 30-task confirmation on finalists:** Promote the top-performing models from this screening sweep to the full 30-task Experiment 01 suite for higher statistical power on close accuracy margins.
+2. **Repeatability & `pass@3` reliability:** Add a 3× fresh-run sub-test on representative anchor tasks (`pass@1` alongside `pass@3` and geometric drift) for top candidates, matching Experiment 01's Repeatability Sub-Test.
+3. **Everyday maker & mechanism prompts:** Expand beyond mechanical-engineering benchmarks to cover underspecified consumer maker prompts (enclosures, mounts, organizers) and clearance-sensitive mechanisms (print-in-place hinges, threads, snap-fits).
+4. **End-to-end printability & slicing:** Pair B-rep/STEP software checks with Open Maker's overhang/print-readiness diagnostics and physical 3D-printing verification in Experiment 02.
