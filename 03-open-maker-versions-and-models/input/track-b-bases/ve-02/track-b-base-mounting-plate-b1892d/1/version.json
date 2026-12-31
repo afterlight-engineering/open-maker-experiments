@@ -1,0 +1,60 @@
+{
+ "format": 1,
+ "units": "mm",
+ "up": "z",
+ "parts": [],
+ "number": 1,
+ "made_at": "2026-12-31T15:29:36Z",
+ "why": "Canonical deterministic Track B base fixture",
+ "sizes": {
+  "length": 80.0,
+  "width": 40.0,
+  "thickness": 5.0,
+  "hole_diameter": 6.0,
+  "edge_inset": 6.0
+ },
+ "size_mm": [
+  80.0,
+  40.0,
+  5.0
+ ],
+ "notes": [],
+ "schema": {
+  "length": {
+   "value": 80.0,
+   "min": 40.0,
+   "max": 200.0,
+   "step": 1.0,
+   "label": "Plate length (mm)"
+  },
+  "width": {
+   "value": 40.0,
+   "min": 16.0,
+   "max": 120.0,
+   "step": 1.0,
+   "label": "Plate width (mm)"
+  },
+  "thickness": {
+   "value": 5.0,
+   "min": 2.0,
+   "max": 20.0,
+   "step": 0.5,
+   "label": "Plate thickness (mm)"
+  },
+  "hole_diameter": {
+   "value": 6.0,
+   "min": 2.0,
+   "max": 12.0,
+   "step": 0.5,
+   "label": "Hole diameter (mm)"
+  },
+  "edge_inset": {
+   "value": 6.0,
+   "min": 2.0,
+   "max": 20.0,
+   "step": 0.5,
+   "label": "Edge inset (mm)"
+  }
+ },
+ "mark": "8a891eef3616a7685240add5052842a66d5675401142ff90abbd20203545875d"
+}

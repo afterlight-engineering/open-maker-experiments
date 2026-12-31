@@ -28,8 +28,8 @@ PR `#121` doesn't merge cleanly onto `main@e05ffdb` (conflicts in `open_maker/se
 
 Their commits are in the *Pinned builds* table of [handoff-claude.md](handoff-claude.md#pinned-builds), and every tester and model runs exactly those commits. Everything else that has to be the same for every tester is in its [*Fixed for every tester*](handoff-claude.md#fixed-for-every-tester) table.
 
-### Track B base designs (Ritvik, once)
-On `G1` with `claude-opus-5-6`, send the `ve-01` and `ve-02` base design prompts, each as a fresh design, then commit each design's folder, unchanged and under its own name, as `input/track-b-bases/ve-01/<design_id>/` and `input/track-b-bases/ve-02/<design_id>/`. Every tester edits copies of these, never new ones.
+### Track B base designs (committed, zero LLM bias)
+`ve-01` (`track-b-base-enclosure-a1150f`, `60×90×30 mm`) and `ve-02` (`track-b-base-mounting-plate-b1892d`, `80×40×5 mm`) are hand-authored, deterministic `build123d` fixtures saved natively through `G1@e05ffdb` and committed under `input/track-b-bases/ve-01/` and `input/track-b-bases/ve-02/`. Every tester and model edits copies of these exact bases, eliminating author-model bias.
 
 ---
 

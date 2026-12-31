@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "id": "track-b-base-mounting-plate-b1892d",
+ "title": "Track B Base Mounting Plate",
+ "made_at": "2026-12-31T15:29:34Z",
+ "shown": 1,
+ "versions": [
+  {
+   "number": 1,
+   "why": "Canonical deterministic Track B base fixture",
+   "made_at": "2026-12-31T15:29:36Z"
+  }
+ ],
+ "archived": false,
+ "alone": "2f026aba253ccb536afbff771b8e2a3c0915075fff25a0c661b5c8a3c0e226cf",
+ "named": false,
+ "painted": false,
+ "sessions": {}
+}
