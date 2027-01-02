@@ -30,7 +30,8 @@
 ### Where Claude 3D Builds Won
 1. **Dimensioned `BenchCAD 2.0` precision:** Perfect `0.00 mm` bounding-box error and `1.000–1.001` volume ratio across all 4 dimensioned drawing & multi-STEP assembly tasks (`bc2-t1-001/002`, `bc2-t2-001/002`).
 2. **`CADTestBench` unit tests:** `45/48` (`93.8%`) vs. `44/48` (`91.7%`), beating Open Maker on `ctb-00009529` (`13/15` vs. `11/15`).
-3. **Lower bounding-box drift on ambiguous text (`ctb-00520638` repeatability):** `2.01 mm` max drift vs. Open Maker's `7.91 mm` (though Open Maker had lower volume CV: `8.60%` vs. `11.31%`).
+
+> **Correction (2027-01-01):** An earlier version listed lower bounding-box drift on `ctb-00520638` (`2.01 mm` vs. `7.91 mm`) as a Claude win. That compared millimetres across parts built at different scales: the prompt gives bare "units", and Claude built a ~28 mm part (1 unit = 1 in) while Open Maker built a ~111 mm part (1 unit = 100 mm). Relative to part size, max drift was `15.00%` (Claude) vs. `12.37%` (Open Maker). Because the two tools built the part at different scales, this is not scored as a win for either. See the repeatability table below.
 
 ---
 
@@ -105,7 +106,7 @@ We logged exact batch-level usage `%` from `claude.ai/settings/usage` across eve
 | :--- | :--- | :--- | :--- | :---: |
 | **`t2c-L1_26`** | Simple text | `vol_cv = 0.00%`, `drift = 0.00 mm` | `vol_cv = 0.00%`, `drift = 0.00 mm` | **Tie** (deterministic) |
 | **`cgb-101`** | 2D engineering drawing | `vol_cv = 0.00%`, `drift = 0.00 mm` | `vol_cv = 0.03%`, `drift = 0.00 mm` | **Tie** (`< 0.05%` CV) |
-| **`ctb-00520638`** | Complex/ambiguous text | `vol_cv = 8.60%`, `drift = 7.91 mm` | `vol_cv = 11.31%`, `drift = 2.01 mm` | **Split** (OM lower vol CV; Claude lower bbox drift) |
+| **`ctb-00520638`** | Complex/ambiguous text | `vol_cv = 8.60%`, `drift = 7.91 mm` (`12.37%` of part size; ~111 mm part) | `vol_cv = 11.31%`, `drift = 2.01 mm` (`15.00%` of part size; ~28 mm part) | **Not comparable** (different unit scales; both drifted) |
 
 ---
 
@@ -116,3 +117,5 @@ We logged exact batch-level usage `%` from `claude.ai/settings/usage` across eve
 ![Accuracy Head-to-Head](charts/02-accuracy-head-to-head.png)
 
 ![Repeatability Drift](charts/03-repeatability-drift.png)
+
+The drift panel is relative to part size: for each axis, `(max − min) / mean` across the 3 runs, largest axis shown. Regenerate with `scripts/make_repeatability_chart.py`.
