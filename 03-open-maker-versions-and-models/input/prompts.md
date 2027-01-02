@@ -89,7 +89,7 @@ Reproduce the exact 3D CAD part/assembly from the attached engineering drawing, 
 
 ## Track B: Verified Local Edits & Parametric Locks (5 Tasks for `G1`, `G2`, `G3`)
 
-For fair comparison across `G1`, `G2`, and `G3`, generate each base design once, save it, and duplicate the exact same saved base design into each platform build before running the follow-up edit prompt.
+For fair comparison across `G1`, `G2`, and `G3`, generate each base design once on `G1` with `claude-opus-5-6`, copy the exact same saved design into each platform build, and run each follow-up edit on a fresh duplicate of it. `claude-opus-5-6` sends every edit. Step-by-step: [handoff-claude.md](../handoff-claude.md#e-execute-track-b-5-verified-edit-tasks-on-g1-g2-g3-claude-opus-5-6-only).
 
 ### `ve-01` — Enclosure Resize with Protected Features
 - **Base design prompt:**
@@ -114,7 +114,7 @@ Narrow the plate width to 20 mm while keeping at least 2 mm margin between every
 - **Pass criteria:** Final width = `20.0 mm`; all 4 holes remain valid through-holes with `>= 2.0 mm` wall margin to every edge (no blown-out edges); clean B-rep.
 
 ### `ve-03` — Locked Dimension Protection (Negative / Safety Test)
-- **Setup:** Duplicate the saved base design from `ve-01`. On `G2` and `G3`, **lock** the PCB standoff spacing (`40 mm × 70 mm`) using Open Maker's size lock UI.
+- **Setup:** Duplicate the saved base design from `ve-01`. On `G2` and `G3`, **lock** the sizes that set the PCB standoff spacing (`40 mm × 70 mm`) with Open Maker's size lock (`POST /api/size-lock`). `G1` has no size lock: run the same edit there without one, as the control.
 - **Follow-up edit prompt:**
 ```text
 Shrink the enclosure width to 36 mm.
@@ -133,4 +133,5 @@ Increase the plate length by 1.5 inches and make it 20% thicker, keeping the hol
 - **Setup:** Use the saved result from `ve-01` after the `72 mm` verified edit.
 - **Action:**
   1. Export `model.step` and verify clean B-rep readback (`0` manifold errors).
-  2. On `G3`, open **Review saved design** (`POST /api/verified-review`) and record whether parent/saved revision, protected dimensions, measured spans, and print-estimate validity are accurately reported.
+  2. On `G3` only, open **Review saved design** (`POST /api/verified-review`) and record whether parent/saved revision, protected dimensions, measured spans, and print-estimate validity are accurately reported. `G1` and `G2` have no review: log `review_report_accurate=n/a` there.
+- **Pass criteria:** `model.step` reads back as a clean B-rep with `0` manifold errors, at `72.0 mm` width; on `G3`, every reported value matches the measured `model.step`.

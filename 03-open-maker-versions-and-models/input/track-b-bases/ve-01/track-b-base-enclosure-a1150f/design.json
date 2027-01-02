@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "id": "track-b-base-enclosure-a1150f",
+ "title": "Track B Base Enclosure",
+ "made_at": "2026-12-31T15:29:26Z",
+ "shown": 1,
+ "versions": [
+  {
+   "number": 1,
+   "why": "Canonical deterministic Track B base fixture",
+   "made_at": "2026-12-31T15:29:34Z"
+  }
+ ],
+ "archived": false,
+ "alone": "08e3cf9aaf932c550591d0f307aeb349a3b11d2264bd953ab59636fb8ce9a315",
+ "named": false,
+ "painted": false,
+ "sessions": {}
+}

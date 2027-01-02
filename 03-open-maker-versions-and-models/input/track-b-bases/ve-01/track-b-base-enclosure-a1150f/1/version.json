@@ -1,0 +1,127 @@
+{
+ "format": 1,
+ "units": "mm",
+ "up": "z",
+ "parts": [
+  {
+   "name": "Body",
+   "triangles": 4080,
+   "size_mm": [
+    60.0,
+    90.0,
+    27.5
+   ],
+   "lies_on": "bottom",
+   "opens": null,
+   "on": null,
+   "bends": null
+  },
+  {
+   "name": "Lid",
+   "triangles": 44,
+   "size_mm": [
+    60.0,
+    90.0,
+    5.5
+   ],
+   "lies_on": "top",
+   "opens": null,
+   "on": null,
+   "bends": null
+  }
+ ],
+ "number": 1,
+ "made_at": "2026-12-31T15:29:34Z",
+ "why": "Canonical deterministic Track B base fixture",
+ "sizes": {
+  "width": 60.0,
+  "length": 90.0,
+  "height": 30.0,
+  "wall": 2.5,
+  "mount_spacing_x": 40.0,
+  "mount_spacing_y": 70.0,
+  "standoff_height": 5.0,
+  "port_width": 12.0,
+  "port_height": 6.0,
+  "lid_gap": 0.3
+ },
+ "size_mm": [
+  60.0,
+  90.0,
+  30.0
+ ],
+ "notes": [],
+ "schema": {
+  "width": {
+   "value": 60.0,
+   "min": 30.0,
+   "max": 120.0,
+   "step": 1.0,
+   "label": "Enclosure width (mm)"
+  },
+  "length": {
+   "value": 90.0,
+   "min": 50.0,
+   "max": 160.0,
+   "step": 1.0,
+   "label": "Enclosure length (mm)"
+  },
+  "height": {
+   "value": 30.0,
+   "min": 18.0,
+   "max": 80.0,
+   "step": 1.0,
+   "label": "Enclosure height (mm)"
+  },
+  "wall": {
+   "value": 2.5,
+   "min": 1.5,
+   "max": 5.0,
+   "step": 0.5,
+   "label": "Wall thickness (mm)"
+  },
+  "mount_spacing_x": {
+   "value": 40.0,
+   "min": 20.0,
+   "max": 100.0,
+   "step": 1.0,
+   "label": "PCB mount spacing X (mm)"
+  },
+  "mount_spacing_y": {
+   "value": 70.0,
+   "min": 30.0,
+   "max": 130.0,
+   "step": 1.0,
+   "label": "PCB mount spacing Y (mm)"
+  },
+  "standoff_height": {
+   "value": 5.0,
+   "min": 2.0,
+   "max": 15.0,
+   "step": 0.5,
+   "label": "Standoff height (mm)"
+  },
+  "port_width": {
+   "value": 12.0,
+   "min": 6.0,
+   "max": 24.0,
+   "step": 0.5,
+   "label": "USB-C port width (mm)"
+  },
+  "port_height": {
+   "value": 6.0,
+   "min": 3.0,
+   "max": 12.0,
+   "step": 0.5,
+   "label": "USB-C port height (mm)"
+  },
+  "lid_gap": {
+   "value": 0.3,
+   "min": 0.1,
+   "max": 1.0,
+   "step": 0.05,
+   "label": "Lid clearance gap (mm)"
+  }
+ },
+ "mark": "f5db96d61a5eaee0d0b90193801449c5c707ab169c573f6e452bf378d8a059ae"
+}
